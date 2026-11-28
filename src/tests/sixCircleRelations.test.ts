@@ -36,10 +36,10 @@ function isProjectionOnSegment(
 }
 
 const testCases = [
-  { a: 4, b: 3, name: '(3, 4, 5)' },
-  { a: 12, b: 5, name: '(5, 12, 13)' },
-  { a: 15, b: 8, name: '(8, 15, 17)' },
-  { a: 24, b: 7, name: '(7, 24, 25)' },
+  { a: 4, b: 3, name: '(4, 3, 5)' },
+  { a: 12, b: 5, name: '(12, 5, 13)' },
+  { a: 15, b: 8, name: '(15, 8, 17)' },
+  { a: 24, b: 7, name: '(24, 7, 25)' },
   { a: 4, b: 4, name: 'Isosceles (4, 4, 4√2)' },
 ];
 
