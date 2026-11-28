@@ -4,6 +4,12 @@
  */
 
 import { Point2D, FourCirclesCalculations } from '../types/geometry.ts';
+import {
+  calculateSinHalfAngleA,
+  calculateSinHalfAngleB,
+  calculateRhoA,
+  calculateRhoB,
+} from './SixCircleRelations.ts';
 
 export interface AdditionalCircleGeometry {
   id: 'KaStar' | 'KbStar';
@@ -43,17 +49,11 @@ export function calculateSixCircleRelations(calc: FourCirclesCalculations): SixC
   const { a, b, c, A, B } = triangle;
   const r = incircle.radius;
 
-  // Half-angle sines:
-  // For vertex A (angle alpha between leg OA [length a] and hypotenuse AB): cos(alpha) = a / c
-  // sin(alpha / 2) = sqrt((1 - cos(alpha)) / 2) = sqrt((c - a) / (2c))
-  const sinHalfAlpha = Math.sqrt(Math.max(0, (c - a) / (2 * c)));
-  // For vertex B (angle beta between leg OB [length b] and hypotenuse AB): cos(beta) = b / c
-  // sin(beta / 2) = sqrt((1 - cos(beta)) / 2) = sqrt((c - b) / (2c))
-  const sinHalfBeta = Math.sqrt(Math.max(0, (c - b) / (2 * c)));
+  const sinHalfAlpha = calculateSinHalfAngleA(a, c);
+  const sinHalfBeta = calculateSinHalfAngleB(b, c);
 
-  // Radii of additional circles: rho = r * (1 - sin(theta/2)) / (1 + sin(theta/2))
-  const rhoA = r * ((1 - sinHalfAlpha) / (1 + sinHalfAlpha));
-  const rhoB = r * ((1 - sinHalfBeta) / (1 + sinHalfBeta));
+  const rhoA = calculateRhoA(r, sinHalfAlpha);
+  const rhoB = calculateRhoB(r, sinHalfBeta);
 
   // Centers along angle bisector from vertex A and B towards incenter I(r, r):
   // C_A = A + (rhoA / r) * (I - A)
