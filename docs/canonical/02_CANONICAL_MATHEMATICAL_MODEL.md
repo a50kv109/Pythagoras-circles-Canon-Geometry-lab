@@ -95,3 +95,17 @@ Connecting incenter $I$ to vertices $A, B, C$ partitions $\triangle ABC$ into th
   - Side–Area Share Isomorphism: $w^{\text{area}}_k = \dfrac{S_k}{S} = \dfrac{s_k}{a+b+c} = w^{\text{side}}_k$.
   - Pythagorean Sub-Triangle Area Law: $S_a^2 + S_b^2 = S_c^2$.
   - Area Defect: $S_a + S_b - S_c = r^2$.
+
+---
+
+## 8. Six-Circle Relations Model (Module 10 Extension)
+
+- **Construction & Tangency:** Two additional internal circles $K_A^*$ and $K_B^*$ located near acute vertices $A$ and $B$, each tangent to the respective leg ($OA$ or $OB$), the hypotenuse ($AB$), and externally to the central incircle ($K_i$).
+- **Radii Formulas (`PROVEN`, `SixCircleRelations.ts`):**
+  $$\rho_A = r \frac{1 - \sin(A/2)}{1 + \sin(A/2)}, \qquad \rho_B = r \frac{1 - \sin(B/2)}{1 + \sin(B/2)}$$
+  where half-angle sines are computed via:
+  $$\sin(A/2) = \sqrt{\frac{c - a}{2c}}, \qquad \sin(B/2) = \sqrt{\frac{c - b}{2c}}$$
+- **Center Coordinates:**
+  $$C_A = A + \frac{\rho_A}{r} (I - A), \qquad C_B = B + \frac{\rho_B}{r} (I - B)$$
+- **Scope Note:** This extension belongs to the runtime mathematical model and experimental research module 10, remaining distinct from the independent canonical core (`src/canonical/`).
+

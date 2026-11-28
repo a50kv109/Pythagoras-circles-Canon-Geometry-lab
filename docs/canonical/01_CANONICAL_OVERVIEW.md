@@ -28,7 +28,7 @@ The laboratory provides a deterministic, interactive mathematical research envir
 
 ## 4. Implemented Functional Capabilities
 - **Interactive SVG Scene (`src/components/geometry/GeometryBoard.tsx`)**: Draggable vertices $A$ (along $+Oy$) and $B$ (along $+Ox$), arc tangency dragging ($T_{AB}$ in arc modules), pan/zoom, layer filters, construction animation, and PNG/SVG export.
-- **Nine Analytical Workspace Modules (`src/App.tsx`, `src/components/common/Header.tsx`)**:
+- **Ten Analytical Workspace Modules (`src/App.tsx`, `src/components/common/Header.tsx`)**:
   1. `01. Four Circles` (`four_circles`)
   2. `02. √K Identity` (`identity_proof`)
   3. `03. Incircle Kᵢ` (`incircle_focus`)
@@ -38,6 +38,7 @@ The laboratory provides a deterministic, interactive mathematical research envir
   7. `07. Arc & Angles` (`arc_angle_analysis`)
   8. `08. Three Arcs Kᵢ` (`incircle_arc_distribution`)
   9. `09. Arc–Side–Area` (`arc_side_area`)
+  10. `10. Six Circles` (`six_circle_relations`)
 - **Incenter Partition Overlay & Controls**: Interactive SVG overlay + floating panel (`geometric`, `proof` [7 steps], and `spectral` [illustrative preview] modes).
 - **Trilingual UI**: Full **Russian (`ru`)**, **Ukrainian (`uk`)**, and **English (`en`)** localization in `src/i18n/translations.ts`. (Note: `IncenterPartitionControls.tsx` and `IncenterPartitionSpectralPanel.tsx` currently contain Russian-only hardcoded UI labels.)
 - **Live Invariant Checking & Presets**: 17 live scale-normalized checks (`validateAllFiveCirclesInvariants`) in `InvariantsPanel.tsx` and `TestRunnerModal.tsx`, side-by-side comparison (`ComparisonModal.tsx`), Undo/Redo, and JSON save/load.
