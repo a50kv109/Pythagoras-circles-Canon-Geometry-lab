@@ -111,10 +111,11 @@ export function calculateSixCircleRelations(calc: FourCirclesCalculations): SixC
   const tangencyHypA = getHypotenuseTangency(centerA, rhoA);
   const tangencyHypB = getHypotenuseTangency(centerB, rhoB);
 
-  // Tangency point with incircle Ki: segment connecting centerA and I, at distance rhoA from centerA (or distance r from I)
-  // Since centerA, I, and A are collinear, the tangency point between K_A* and K_i is:
-  // T_Ai = centerA + rhoA * unit_vector(I - centerA) = centerA + (rhoA / (r - rhoA)) * (I - centerA)?
-  // Since I - centerA has length r - rhoA and points towards I:
+  // Tangency point with incircle Ki: segment connecting center C_A (or C_B) and incenter I, at distance rho from center.
+  // Along the angle bisector of A: |AI| = r / sin(A/2) and |A - C_A| = rhoA / sin(A/2), so
+  // |I - C_A| = (r - rhoA) / sin(A/2) = r + rhoA (by rhoA = r * (1 - sin(A/2)) / (1 + sin(A/2))),
+  // and similarly |I - C_B| = r + rhoB, establishing external tangency with Ki:
+  // T_Ai = C_A + rhoA * (I - C_A) / |I - C_A| = C_A + (rhoA / (r + rhoA)) * (I - C_A).
   const getIncircleTangency = (center: Point2D, rho: number): Point2D => {
     const dx = I.x - center.x;
     const dy = I.y - center.y;

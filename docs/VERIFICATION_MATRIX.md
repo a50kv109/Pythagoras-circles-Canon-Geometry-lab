@@ -40,7 +40,28 @@ This matrix maps every UMFP formula passport (`PCL-A01`–`PCL-G29`) and open re
 
 ---
 
-## 2. Open Conjectures & Analogies (Outside `v1.0.0` Scope)
+## 2. Module 10 — Six-Circle Relations (`src/math/SixCircleRelations.ts`, `SixCircleRelationsModel.ts`)
+
+Module 10 extends the runtime leg-indexed geometry model with two internal circles $K_A^*$ and $K_B^*$ near acute vertices $A$ and $B$. Legacy five-circle runtime invariants (`validateAllFiveCirclesInvariants`) verify only the five baseline circles ($K_a, K_b, K_c, K_i, K_o$) and do **not** verify the six-circle relations; dedicated automated verification is provided by `src/tests/sixCircleRelations.test.ts` (included in `npm test`, `tol = 1e-9`).
+
+| Verification Topic | Automated Test Coverage (`sixCircleRelations.test.ts`) | Analytical Proof vs. Computational Scope |
+|---|---|---|
+| 1. Positive radii & bounds | Asserts $\rho_A > 0, \rho_B > 0$ and $\rho_A < r, \rho_B < r$ across 5 control triangles: `(4, 3, 5)`, `(12, 5, 13)`, `(15, 8, 17)`, `(24, 7, 25)`, and isosceles `(4, 4, 4\sqrt{2})` | Radius formulas $\rho_X = r\frac{1-\sin(X/2)}{1+\sin(X/2)}$ are analytically `PROVEN`; inequalities are `VERIFIED_COMPUTATIONALLY` on the 5 tested triangles |
+| 2. Circle-center placement | Asserts $C_A = (x_A, y_A)$ and $C_B = (x_B, y_B)$ have strictly positive coordinates ($x > 0, y > 0$) inside Q1 | Bisector interpolation $C_X = X + \frac{\rho_X}{r}(I - X)$ is analytically `PROVEN`; Q1 positivity is `VERIFIED_COMPUTATIONALLY` on tested cases |
+| 3. Leg tangency | Asserts $|C_A.x - \rho_A| < 10^{-9}$ (distance to $OA$ along $x=0$) and $|C_B.y - \rho_B| < 10^{-9}$ (distance to $OB$ along $y=0$) | Follows analytically from $I = (r, r)$ and bisector similarity (`PROVEN`); checked numerically across 5 control triangles |
+| 4. Hypotenuse line $AB$ tangency | Independent point-to-line distance from $C_A, C_B$ to line $AB$ verified equal to $\rho_A, \rho_B$ within $10^{-9}$ | Independent geometric residual check (`VERIFIED_COMPUTATIONALLY`) corroborating the analytical bisector construction |
+| 5. Hypotenuse segment $AB$ containment | Orthogonal projection parameter $t \in [-\text{TOL}, 1+\text{TOL}]$ asserted for `tangencyHyp` of $K_A^*$ and $K_B^*$ on segment $AB$ | `VERIFIED_COMPUTATIONALLY` on the 5 control triangles (confirms tangency lies on segment $AB$, not its extension) |
+| 6. External tangency to incircle $K_i$ | Asserts $\|C_A - I\| = r + \rho_A$ and $\|C_B - I\| = r + \rho_B$ within $10^{-9}$ | Analytically `PROVEN` via $\|IC_X\| = \frac{r-\rho_X}{\sin(X/2)} = r + \rho_X$; `VERIFIED_COMPUTATIONALLY` across all 5 test cases |
+| 7. Leg-swap symmetry | Swapping `(4, 3)` $\leftrightarrow$ `(3, 4)` asserts $\rho_A(4,3) = \rho_B(3,4)$ and $\rho_B(4,3) = \rho_A(3,4)$ within $10^{-9}$ | Symmetry of runtime leg-indexed formulas (`PROVEN`); `VERIFIED_COMPUTATIONALLY` on `(4, 3)` vs. `(3, 4)` |
+| 8. Uniform scaling ($\lambda$) | Scaling `(4, 3)` by $\lambda = 2.5$ asserts $\rho_A(\lambda a, \lambda b) = \lambda \rho_A(a, b)$ and $\rho_B(\lambda a, \lambda b) = \lambda \rho_B(a, b)$ | Linear $\lambda^1$ homogeneity (`PROVEN`); `VERIFIED_COMPUTATIONALLY` at $\lambda = 2.5$ |
+| 9. Area scaling ($\lambda^2$) | Asserts $\operatorname{Area}(K_A^*)(\lambda a, \lambda b) = \lambda^2 \operatorname{Area}(K_A^*)(a, b)$ at $\lambda = 2.5$ | Quadratic $\lambda^2$ area homogeneity (`PROVEN`); `VERIFIED_COMPUTATIONALLY` for $K_A^*$ at $\lambda = 2.5$ |
+| 10. Dimensionless ratio invariance | Asserts `alphaRatio` ($2\rho_A/a$) remains invariant under $\lambda = 2.5$ | Scale invariance of dimensionless ratios (`PROVEN`); `VERIFIED_COMPUTATIONALLY` for `alphaRatio` at $\lambda = 2.5$ |
+
+*(Note: No universal six-circle area/radii-sum invariant is claimed as `PROVEN`; $(\rho_A + \rho_B)/r$ is strictly non-constant across triangles and remains under research classification in `docs/research/SIX_CIRCLE_RELATIONS.md`.)*
+
+---
+
+## 3. Open Conjectures & Analogies (Outside `v1.0.0` Scope)
 
 | Topic | Description | UMFP Validity Status | Current Repository State |
 |---|---|---|---|
@@ -50,8 +71,8 @@ This matrix maps every UMFP formula passport (`PCL-A01`–`PCL-G29`) and open re
 
 ---
 
-## 3. Verification Boundaries
+## 4. Verification Boundaries
 
-1. **Automated Unit Tests (`npm test`):** Pure mathematical & synchronization checks across Sections 1–9 in `src/tests/geometry.test.ts` (`tol = 1e-9`).
-2. **Runtime Monitors:** `validateAllFiveCirclesInvariants` evaluates all 17 invariants (8 core Four-Circle + 9 Thales Circumcircle) live inside `InvariantsPanel.tsx` and `TestRunnerModal.tsx`.
+1. **Automated Unit Tests (`npm test`):** Executes three test suites sequentially: `src/tests/geometry.test.ts` (Sections 1–10), `src/tests/incenterPartition.test.ts`, and `src/tests/sixCircleRelations.test.ts` (`tol = 1e-9`). Additional standalone experiment and canonical suites exist in `src/tests/`.
+2. **Runtime Monitors:** `validateAllFiveCirclesInvariants` evaluates all 17 five-circle invariants (8 core Four-Circle + 9 Thales Circumcircle) live inside `InvariantsPanel.tsx` and `TestRunnerModal.tsx`. Six-circle relations are verified separately by `src/tests/sixCircleRelations.test.ts` and are not part of `validateAllFiveCirclesInvariants`.
 3. **Not Covered by Automated Tests:** Browser DOM/pointer rendering, CSS responsiveness across viewports, and CDN availability (no Playwright/RTL harness is installed).

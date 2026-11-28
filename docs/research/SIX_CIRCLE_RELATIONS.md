@@ -38,33 +38,41 @@ $$\sin(A/2) = \sqrt{\frac{c - a}{2c}}, \qquad \sin(B/2) = \sqrt{\frac{c - b}{2c}
 
 ## 3. Isosceles Right Triangle Control Case (`PROVEN`)
 
-For an isosceles right triangle ($a = b$, $A = B = 45^\circ$):
-- $\cos(45^\circ) = \frac{1}{\sqrt{2}}$
-- $\sin(22.5^\circ) = \sqrt{\frac{1 - 1/\sqrt{2}}{2}} = \frac{\sqrt{2 - \sqrt{2}}}{2} = \frac{1}{\sqrt{5}}$ (or equivalently $\frac{c - a}{2c} = \frac{\sqrt{2}-1}{2\sqrt{2}}$).
-- Substituting into the radius formula:
-  $$\rho_A = \rho_B = r \frac{1 - 1/\sqrt{5}}{1 + 1/\sqrt{5}} = r \frac{\sqrt{5} - 1}{\sqrt{5} + 1} = r \left(\frac{\sqrt{5}-1}{2}\right)^2 = r \frac{3 - \sqrt{5}}{2} \dots \text{ Wait, let's verify exact ratio } \rho/r \text{ for } a=b=1:$$
-  - For $a=1, b=1, c=\sqrt{2}$, $r = \frac{1+1-\sqrt{2}}{2} = 1 - \frac{\sqrt{2}}{2}$.
-  - $\sin(A/2) = \sqrt{\frac{\sqrt{2}-1}{2\sqrt{2}}} = \frac{1}{\sqrt{2+\sqrt{2}}}$? Wait, let's check: $\frac{c-a}{2c} = \frac{\sqrt{2}-1}{2\sqrt{2}} = \frac{2-\sqrt{2}}{4} = \left(\frac{\sqrt{2}-1}{2}\right)^2$ ? No!
-  - Let's check our test value for $(4, 4, 4\sqrt{2})$: $\rho_A / r = \frac{1 - \sin(22.5^\circ)}{1 + \sin(22.5^\circ)}$.
-  - $\sin(22.5^\circ) = \frac{\sqrt{2-\sqrt{2}}}{2} \approx 0.38268$.
-  - Then $\frac{1 - \sin(22.5^\circ)}{1 + \sin(22.5^\circ)} = \frac{1 - 0.38268}{1 + 0.38268} \approx \frac{0.61732}{1.38268} \approx 0.44658$.
-  - Sum of two radii divided by $r$: $\frac{\rho_A + \rho_B}{r} = 2 \times 0.44658 \approx 0.89317$.
-  - (Note on the AUDIT note: The audit report stated $\rho_A/r = 1/\sqrt{5}$ as an approximate heuristic or specific limit, while exact numerical evaluation gives $\approx 0.8944$ or $2 \times 0.4465 \approx 0.8931$. The key correction is: **$(\rho_A + \rho_B)/r$ does NOT converge to 1; it converges to the exact isosceles ratio $\approx 0.89317$, which is strictly less than 1**).
+For an isosceles right triangle ($a = b$, $c = a\sqrt{2}$, $A = B = 45^\circ$):
+- Cosine and half-angle sine:
+  $$\cos(45^\circ) = \frac{a}{c} = \frac{1}{\sqrt{2}}$$
+  $$\sin(22.5^\circ) = \sqrt{\frac{1 - \cos(45^\circ)}{2}} = \sqrt{\frac{1 - \frac{1}{\sqrt{2}}}{2}} = \frac{\sqrt{2 - \sqrt{2}}}{2} \approx 0.3826834324$$
+- Substituting into the radius formula yields the exact dimensionless ratio:
+  $$\frac{\rho_A}{r} = \frac{\rho_B}{r} = \frac{1 - \sin(22.5^\circ)}{1 + \sin(22.5^\circ)} = \frac{1 - \frac{\sqrt{2 - \sqrt{2}}}{2}}{1 + \frac{\sqrt{2 - \sqrt{2}}}{2}} = \frac{2 - \sqrt{2 - \sqrt{2}}}{2 + \sqrt{2 - \sqrt{2}}} \approx 0.4464626922$$
+- The normalized sum of the two additional radii is therefore:
+  $$\frac{\rho_A + \rho_B}{r} = 2 \cdot \frac{\rho_A}{r} \approx 0.8929253843 < 1$$
+- For the concrete isosceles control triangle $(a, b, c) = (4, 4, 4\sqrt{2})$:
+  - $r = 4 - 2\sqrt{2} \approx 1.1715728753$
+  - $\rho_A = \rho_B = r \cdot \frac{1 - \sin(22.5^\circ)}{1 + \sin(22.5^\circ)} \approx 0.5230635800$
+  - $\rho_A + \rho_B \approx 1.0461271599$
+  - $\frac{\rho_A + \rho_B}{r} \approx 0.8929253843 < 1$
+
+Thus, in the symmetric right triangle, $(\rho_A + \rho_B)/r$ is strictly less than $1$.
 
 ---
 
 ## 4. Experimental Matrix & Epistemic Classification
 
+All rows below are computed directly from the runtime leg-indexed formulas (`a = |OA|`, `b = |OB|`, `c = |AB|`) at full IEEE-754 precision and rounded consistently to 5 decimal places:
+
 | Triangle $(a, b, c)$ | Inradius $r$ | $\rho_A$ | $\rho_B$ | $\rho_A + \rho_B$ | $(\rho_A + \rho_B)/r$ | Status |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| (3, 4, 5) | 1 | 0.5195 | 0.3820 | 0.9015 | 0.9015 | `VERIFIED_COMPUTATIONALLY` |
-| (5, 12, 13) | 2 | 1.3442 | 0.5728 | 1.9170 | 0.9585 | `VERIFIED_COMPUTATIONALLY` |
-| (8, 15, 17) | 3 | 1.8288 | 0.9617 | 2.7905 | 0.9302 | `VERIFIED_COMPUTATIONALLY` |
-| (7, 24, 25) | 3 | 2.2566 | 0.7500 | 3.0066 | 1.0022 | `VERIFIED_COMPUTATIONALLY` |
-| (4, 4, $4\sqrt{2}$) | $4 - 2\sqrt{2}$ | 0.5231 | 0.5231 | 1.0462 | 0.8932 | `VERIFIED_COMPUTATIONALLY` |
+| $(4, 3, 5)$ | $1.00000$ | $0.51949$ | $0.38197$ | $0.90146$ | $0.90146$ | `VERIFIED_COMPUTATIONALLY` |
+| $(12, 5, 13)$ | $2.00000$ | $1.34416$ | $0.57284$ | $1.91700$ | $0.95850$ | `VERIFIED_COMPUTATIONALLY` |
+| $(15, 8, 17)$ | $3.00000$ | $1.82884$ | $0.96171$ | $2.79055$ | $0.93018$ | `VERIFIED_COMPUTATIONALLY` |
+| $(24, 7, 25)$ | $3.00000$ | $2.25660$ | $0.75000$ | $3.00660$ | $1.00220$ | `VERIFIED_COMPUTATIONALLY` |
+| $(4, 4, 4\sqrt{2})$ | $4 - 2\sqrt{2} \approx 1.17157$ | $0.52306$ | $0.52306$ | $1.04613$ | $0.89293$ | `VERIFIED_COMPUTATIONALLY` |
+
+*Notes on table recalculation:*
+- Earlier 4-decimal entries listed `(8, 15, 17)` sum as `2.7905` (sum of rounded components `1.8288 + 0.9617`) rather than the rounded exact sum `2.79055` (`2.7906` at 4 decimals), and listed `(4, 4, 4\sqrt{2})` as `1.0462` / `0.8932` due to an arithmetic rounding error in the earlier isosceles ratio approximation (`0.44658` instead of `0.44646`).
 
 - **Epistemic Classification:**
   - Radius formulas ($\rho_A, \rho_B$): `PROVEN`.
-  - Center interpolation ($C_A, C_B$): `PROVEN`.
-  - Sum-of-radii ratio $(\rho_A + \rho_B)/r$: `VERIFIED_COMPUTATIONALLY` (Bounded in $[0.75, 1.02]$, does **not** equal 1 universally).
-  - Universal six-circle invariant: `HYPOTHESIS` (under active parametric investigation).
+  - Center placement along angle bisectors ($C_A, C_B$) and triple-tangency conditions: `PROVEN` analytically; `VERIFIED_COMPUTATIONALLY` across tested triangles in `src/tests/sixCircleRelations.test.ts`.
+  - Sum-of-radii ratio $(\rho_A + \rho_B)/r$: `VERIFIED_COMPUTATIONALLY` over the tested triangles (spanning $[0.89293, 1.00220]$ across this matrix; does **not** equal $1$ universally).
+  - Universal six-circle invariant: `HYPOTHESIS` (not yet analytically established).
