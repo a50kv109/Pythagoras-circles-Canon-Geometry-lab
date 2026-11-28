@@ -746,6 +746,90 @@ export const FourCirclesView: React.FC<FourCirclesViewProps> = ({
       )}
 
       {/* ================================================================= */}
+      {/* 5. Additional Internal Circles K_A* and K_B* (Six-Circle Model)     */}
+      {/* ================================================================= */}
+      {(layerFilter === 'all' || layerFilter === 'six_circles' || activeModule === 'six_circle_relations') && (
+        <g className="six-circles-extension-group">
+          {(() => {
+            const pAStar = toScreen(calc.sixCircles.circleAStar.center, origin, scale);
+            const rAStar = calc.sixCircles.circleAStar.radius * scale;
+            const pBStar = toScreen(calc.sixCircles.circleBStar.center, origin, scale);
+            const rBStar = calc.sixCircles.circleBStar.radius * scale;
+            return (
+              <>
+                <circle
+                  cx={pAStar.x}
+                  cy={pAStar.y}
+                  r={rAStar}
+                  fill="#10b981"
+                  fillOpacity="0.30"
+                  stroke="#059669"
+                  strokeWidth="2"
+                  className="cursor-pointer"
+                  onPointerEnter={() =>
+                    onHoverObject?.({
+                      id: 'circle-Ka-star',
+                      title: 'Дополнительный круг K_A*',
+                      details: `ρ_A = ${calc.sixCircles.circleAStar.radius.toFixed(3)} · K_A* = ${calc.sixCircles.circleAStar.area.toFixed(3)}`,
+                      category: 'circle',
+                    })
+                  }
+                  onPointerLeave={() => onHoverObject?.(null)}
+                />
+                <circle
+                  cx={pBStar.x}
+                  cy={pBStar.y}
+                  r={rBStar}
+                  fill="#f59e0b"
+                  fillOpacity="0.30"
+                  stroke="#d97706"
+                  strokeWidth="2"
+                  className="cursor-pointer"
+                  onPointerEnter={() =>
+                    onHoverObject?.({
+                      id: 'circle-Kb-star',
+                      title: 'Дополнительный круг K_B*',
+                      details: `ρ_B = ${calc.sixCircles.circleBStar.radius.toFixed(3)} · K_B* = ${calc.sixCircles.circleBStar.area.toFixed(3)}`,
+                      category: 'circle',
+                    })
+                  }
+                  onPointerLeave={() => onHoverObject?.(null)}
+                />
+                {showLabels && (
+                  <>
+                    <text
+                      x={pAStar.x}
+                      y={pAStar.y}
+                      textAnchor="middle"
+                      dominantBaseline="middle"
+                      stroke="#f8fafc"
+                      strokeWidth="2.5"
+                      style={{ paintOrder: 'stroke' }}
+                      className="text-[10px] font-mono font-bold fill-emerald-950 select-none pointer-events-none"
+                    >
+                      K_A*
+                    </text>
+                    <text
+                      x={pBStar.x}
+                      y={pBStar.y}
+                      textAnchor="middle"
+                      dominantBaseline="middle"
+                      stroke="#f8fafc"
+                      strokeWidth="2.5"
+                      style={{ paintOrder: 'stroke' }}
+                      className="text-[10px] font-mono font-bold fill-amber-950 select-none pointer-events-none"
+                    >
+                      K_B*
+                    </text>
+                  </>
+                )}
+              </>
+            );
+          })()}
+        </g>
+      )}
+
+      {/* ================================================================= */}
       {/* 4. Fifth Circle Ko: Thales Circumcircle Around Right Triangle OAB */}
       {/* ================================================================= */}
       {showThales && (

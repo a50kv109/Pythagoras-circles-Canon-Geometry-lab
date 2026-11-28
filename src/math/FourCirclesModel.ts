@@ -12,6 +12,7 @@ import { assertValidLegs } from './inputValidation.ts';
 import { calculateRightTriangle } from './RightTriangle.ts';
 import { calculateSquareA, calculateSquareB, calculateSquareC } from './SquareConstruction.ts';
 import { calculateThalesCircumcircle } from './ThalesCircumcircle.ts';
+import { calculateSixCircleRelations } from './SixCircleRelationsModel.ts';
 
 const SQRT_PI = Math.sqrt(Math.PI);
 
@@ -141,7 +142,7 @@ export function calculateFourCircles(a: number, b: number): FourCirclesCalculati
   // Fifth circle: Thales circumcircle K_o around triangle OAB (D_o = c, R_o = c/2, center = (A+B)/2)
   const circumcircle = calculateThalesCircumcircle(triangle, areaKc, circleC.center);
 
-  return {
+  const baseCalcWithoutSix = {
     triangle,
     squareA,
     squareB,
@@ -159,5 +160,12 @@ export function calculateFourCircles(a: number, b: number): FourCirclesCalculati
     pythagoreanAreaDiff,
     areaMinusAll,
     areaContrastExpected,
+  } as FourCirclesCalculations;
+
+  const sixCircles = calculateSixCircleRelations(baseCalcWithoutSix);
+
+  return {
+    ...baseCalcWithoutSix,
+    sixCircles,
   };
 }

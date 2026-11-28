@@ -111,6 +111,7 @@ export interface FourCirclesCalculations {
   circleC: CircleInSquareGeometry; // Kc in Qc
   incircle: TriangleIncircleGeometry; // Ki inside triangle OAB
   circumcircle: ThalesCircumcircleGeometry; // Ko circumscribed around triangle OAB (Thales theorem)
+  sixCircles: import('../math/SixCircleRelationsModel.ts').SixCircleRelationsData; // K_A*, K_B* research extension
 
   // Central identity: sqrt(Ka) + sqrt(Kb) = sqrt(Kc) + sqrt(Ki)
   sqrtSumLegs: number;       // sqrt(Ka) + sqrt(Kb)
@@ -156,7 +157,8 @@ export type ActiveModuleId =
   | 'arc_classification'
   | 'arc_angle_analysis'
   | 'incircle_arc_distribution'
-  | 'arc_side_area';
+  | 'arc_side_area'
+  | 'six_circle_relations';
 
 export type DisplayMode = 'school' | 'research';
 
@@ -168,6 +170,7 @@ export type BoardLayerFilter =
   | 'four_circles_only'
   | 'thales_only'
   | 'five_circles'
+  | 'six_circles'
   | 'incenter_partition';
 
 export interface HoveredObject {

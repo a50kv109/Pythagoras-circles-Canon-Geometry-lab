@@ -19,6 +19,7 @@ import { ArcClassificationPanel } from './components/panels/ArcClassificationPan
 import { ArcAngleAnalysisPanel } from './components/panels/ArcAngleAnalysisPanel.tsx';
 import { IncircleArcDistributionPanel } from './components/panels/IncircleArcDistributionPanel.tsx';
 import { ArcSideAreaPanel } from './components/panels/ArcSideAreaPanel.tsx';
+import { SixCircleRelationsPanel } from './components/panels/SixCircleRelationsPanel.tsx';
 import { InvariantsPanel } from './components/panels/InvariantsPanel.tsx';
 import { ComparisonModal } from './components/panels/ComparisonModal.tsx';
 import { TestRunnerModal } from './components/panels/TestRunnerModal.tsx';
@@ -481,6 +482,8 @@ export default function App() {
                 onChangeLambda={handleChangeLambda}
                 t={t}
               />
+            ) : activeModule === 'six_circle_relations' ? (
+              <SixCircleRelationsPanel calc={calc} t={t} />
             ) : (
               <FourCirclesPanel
                 calc={calc}

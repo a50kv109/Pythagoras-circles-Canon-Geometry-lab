@@ -35,6 +35,7 @@ export const Header: React.FC<HeaderProps> = ({
     { id: 'arc_angle_analysis', label: t.modules.arcAngleAnalysis },
     { id: 'incircle_arc_distribution', label: t.modules.incircleArcDistribution },
     { id: 'arc_side_area', label: t.modules.arcSideArea },
+    { id: 'six_circle_relations', label: t.modules.sixCircleRelations },
   ];
 
   return (
@@ -63,7 +64,9 @@ export const Header: React.FC<HeaderProps> = ({
                         ? 'border-sky-600 text-sky-900 font-bold'
                         : m.id === 'incircle_arc_distribution'
                           ? 'border-blue-600 text-blue-900 font-bold'
-                          : 'border-indigo-600 text-indigo-900 font-bold'
+                          : m.id === 'six_circle_relations'
+                            ? 'border-emerald-600 text-emerald-900 font-bold'
+                            : 'border-indigo-600 text-indigo-900 font-bold'
                   : 'border-transparent hover:text-slate-900'
               }`}
             >

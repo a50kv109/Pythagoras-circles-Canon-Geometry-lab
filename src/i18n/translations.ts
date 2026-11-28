@@ -26,6 +26,7 @@ export interface Translations {
     arcAngleAnalysis: string;
     incircleArcDistribution: string;
     arcSideArea: string;
+    sixCircleRelations: string;
   };
   actions: {
     compare: string;
@@ -396,6 +397,7 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
       arcAngleAnalysis: '07. Дуга и углы',
       incircleArcDistribution: '08. Три дуги Kᵢ',
       arcSideArea: '09. Дуги–Стороны–Площади',
+      sixCircleRelations: '10. Шесть окружностей',
     },
     actions: {
       compare: 'Сравнить',
@@ -846,6 +848,7 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
       arcAngleAnalysis: '07. Дуга і кути',
       incircleArcDistribution: '08. Три дуги Kᵢ',
       arcSideArea: '09. Дуги–Сторони–Площі',
+      sixCircleRelations: '10. Шість кіл',
     },
     actions: {
       compare: 'Порівняти',
@@ -1296,6 +1299,7 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
       arcAngleAnalysis: '07. Arc & Angles',
       incircleArcDistribution: '08. Three Arcs Kᵢ',
       arcSideArea: '09. Arc–Side–Area',
+      sixCircleRelations: '10. Six Circles',
     },
     actions: {
       compare: 'Compare',
