@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/a50kv109/Pythagoras-circles-Canon-Geometry-lab/blob/main/schemas/tpe-canon-passport-1.0.schema.json",
+  "title": "Canon TGP 1.0 / TPE 1.1.0 Passport Structure",
+  "description": "Structural envelope check only. Does not verify digests, status truth, or mathematical invariants.",
+  "oneOf": [
+    { "$ref": "#/$defs/tgp10" },
+    { "$ref": "#/$defs/tpe110" }
+  ],
+  "$defs": {
+    "object": { "type": "object" },
+    "tgp10": {
+      "type": "object",
+      "required": ["metadata", "identification", "geometry", "incircle", "provenance", "validation"],
+      "properties": {
+        "metadata": { "type": "object", "required": ["schema", "specVersion", "exactness"], "properties": { "schema": { "const": "tgp.triangle-geometry-passport" }, "specVersion": { "const": "1.0.0" }, "exactness": { "enum": ["EXACT_INTEGER_STRING", "APPROXIMATE_FLOAT64"] } }, "additionalProperties": true },
+        "identification": { "type": "object", "required": ["tgpId", "domain"], "properties": { "tgpId": { "type": "string", "minLength": 1 }, "domain": { "enum": ["DISCRETE", "CONTINUOUS"] } }, "additionalProperties": true },
+        "geometry": { "type": "object", "required": ["a", "b", "c"], "properties": { "a": { "anyOf": [{ "type": "number" }, { "type": "string" }] }, "b": { "anyOf": [{ "type": "number" }, { "type": "string" }] }, "c": { "anyOf": [{ "type": "number" }, { "type": "string" }] } }, "additionalProperties": true },
+        "incircle": { "$ref": "#/$defs/object" },
+        "provenance": { "$ref": "#/$defs/object" },
+        "validation": { "$ref": "#/$defs/object" }
+      },
+      "additionalProperties": true
+    },
+    "tpe110": {
+      "type": "object",
+      "required": ["tpeVersion", "tgpVersion", "identification", "inputProvenance", "reconstruction", "canonicalGeometry", "verification", "tgpPassport"],
+      "properties": {
+        "tpeVersion": { "const": "1.1.0" },
+        "tgpVersion": { "const": "1.0.0" },
+        "identification": { "type": "object", "required": ["tgpId", "deterministicDigest", "domain", "modelVersion"], "properties": { "tgpId": { "type": "string" }, "deterministicDigest": { "type": "string", "pattern": "^[a-f0-9]{64}$" }, "domain": { "enum": ["DISCRETE", "CONTINUOUS"] }, "modelVersion": { "type": "string" } }, "additionalProperties": true },
+        "inputProvenance": { "$ref": "#/$defs/object" },
+        "reconstruction": { "type": "object", "required": ["A", "B", "C"] },
+        "canonicalGeometry": { "type": "object", "required": ["A", "B", "C", "notationStandard"] },
+        "verification": { "type": "object", "required": ["isValid"] },
+        "tgpPassport": { "$ref": "#/$defs/tgp10" }
+      },
+      "additionalProperties": true
+    }
+  }
+}

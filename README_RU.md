@@ -7,6 +7,8 @@
 
 [English Version (`README.md`)](README.md) · [Каноническая документация](docs/canonical/README.md) · [Канонический обзор](docs/canonical/01_CANONICAL_OVERVIEW.md) · [Математическая модель](docs/canonical/02_CANONICAL_MATHEMATICAL_MODEL.md) · [Архитектура](docs/canonical/05_CANONICAL_ARCHITECTURE.md) · [Паспорта формул (`F01`–`F19`)](docs/canonical/formula-passports/README.md) · [Аудит перед публикацией (Stage 7.2)](docs/canonical/pre-publication-audit/README.md)
 
+Импорт паспортов TPE (TGP 1.0 / TPE 1.1.0) и адаптивные координаты: [Контракт интеграции](docs/integration/TPE_CANON_PASSPORT_CONTRACT.md) · [Руководство для AI-агентов](docs/integration/TPE_CANON_AGENT_GUIDE.md) · [Адаптивная система координат](docs/architecture/ADAPTIVE_COORDINATE_SYSTEM.md). Публичный пример запускается командой `bun run example:tpe`.
+
 ---
 
 ## 1. Обзор проекта

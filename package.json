@@ -9,10 +9,12 @@
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
+    "compare:tpe": "tsx src/tests/generateTpeCanonComparison.ts",
+    "example:tpe": "tsx examples/tpe-import/verify-passport.ts",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
-    "test": "tsx src/tests/geometry.test.ts && tsx src/tests/incenterPartition.test.ts && tsx src/tests/sixCircleRelations.test.ts"
+    "test": "tsx src/tests/geometry.test.ts && tsx src/tests/incenterPartition.test.ts && tsx src/tests/sixCircleRelations.test.ts && tsx src/tests/tpeIntegration.test.ts && tsx src/tests/adaptiveCoordinates.test.ts"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",

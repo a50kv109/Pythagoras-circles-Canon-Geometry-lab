@@ -7,6 +7,8 @@
 
 [Русская версия (`README_RU.md`)](README_RU.md) · [Canonical Documentation](docs/canonical/README.md) · [Canonical Overview](docs/canonical/01_CANONICAL_OVERVIEW.md) · [Mathematical Model](docs/canonical/02_CANONICAL_MATHEMATICAL_MODEL.md) · [Architecture](docs/canonical/05_CANONICAL_ARCHITECTURE.md) · [Formula Passports (`F01`–`F19`)](docs/canonical/formula-passports/README.md) · [Stage 7.2 Pre-Publication Audit](docs/canonical/pre-publication-audit/README.md)
 
+TPE passport import (TGP 1.0 / TPE 1.1.0) and adaptive view/grid notes: [Integration contract](docs/integration/TPE_CANON_PASSPORT_CONTRACT.md) · [Agent guide](docs/integration/TPE_CANON_AGENT_GUIDE.md) · [Adaptive coordinates](docs/architecture/ADAPTIVE_COORDINATE_SYSTEM.md). Run the checked-in public adapter example with `bun run example:tpe`.
+
 ---
 
 ## 1. Overview

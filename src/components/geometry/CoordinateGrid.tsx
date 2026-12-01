@@ -11,6 +11,7 @@ interface CoordinateGridProps {
   height: number;
   origin: Point2D;
   scale: number;
+  gridStep?: number | null;
   showGrid?: boolean;
   showAxes?: boolean;
 }
@@ -20,19 +21,22 @@ export const CoordinateGrid: React.FC<CoordinateGridProps> = ({
   height,
   origin,
   scale,
+  gridStep = null,
   showGrid = true,
   showAxes = true,
 }) => {
   // Determine suitable grid unit step based on zoom level
   const minPixelsPerUnit = 30;
-  let unit = 1;
-  if (scale < minPixelsPerUnit) {
-    unit = scale < 15 ? 5 : 2;
-  } else if (scale > 120) {
-    unit = 0.5;
+  let unit = gridStep ?? 1;
+  if (gridStep === null) {
+    const target = minPixelsPerUnit / Math.max(scale, 1e-9);
+    const power = 10 ** Math.floor(Math.log10(target));
+    unit = [1, 2, 5, 10].map((m) => m * power).find((step) => step * scale >= minPixelsPerUnit) ?? 10 * power;
   }
 
-  const stepPx = unit * scale;
+  const densitySkip = Math.max(1, Math.ceil(Math.max(width, height) / Math.max(unit * scale, 1e-9) / 120));
+  const stepPx = unit * scale * densitySkip;
+  const displayedUnit = unit * densitySkip;
 
   // Grid lines
   const lines: React.ReactNode[] = [];
@@ -42,7 +46,7 @@ export const CoordinateGrid: React.FC<CoordinateGridProps> = ({
     // Vertical grid lines
     const startX = origin.x % stepPx;
     for (let x = startX; x < width; x += stepPx) {
-      const mathX = Math.round(((x - origin.x) / scale) * 100) / 100;
+      const mathX = Number((((x - origin.x) / scale)).toPrecision(6));
       const isAxis = Math.abs(x - origin.x) < 0.5;
       lines.push(
         <line
@@ -74,7 +78,7 @@ export const CoordinateGrid: React.FC<CoordinateGridProps> = ({
     // Horizontal grid lines
     const startY = origin.y % stepPx;
     for (let y = startY; y < height; y += stepPx) {
-      const mathY = Math.round(((origin.y - y) / scale) * 100) / 100;
+      const mathY = Number((((origin.y - y) / scale)).toPrecision(6));
       const isAxis = Math.abs(y - origin.y) < 0.5;
       lines.push(
         <line
@@ -105,7 +109,7 @@ export const CoordinateGrid: React.FC<CoordinateGridProps> = ({
   }
 
   return (
-    <g className="coordinate-grid">
+    <g className="coordinate-grid" data-grid-step={displayedUnit}>
       {lines}
       {showAxes && (
         <>
