@@ -94,6 +94,7 @@ export const GeometryBoard: React.FC<GeometryBoardProps> = ({
 
   // Display toggles
   const [showGrid, setShowGrid] = useState(true);
+  const [manualGridStep, setManualGridStep] = useState<number | null>(null);
   const [showLabels, setShowLabels] = useState(true);
   const [showCenters, setShowCenters] = useState(true);
   const [showRadii, setShowRadii] = useState(true);
@@ -142,23 +143,26 @@ export const GeometryBoard: React.FC<GeometryBoardProps> = ({
     const focusThalesOnly =
       activeModule === 'thales_circumcircle' || layerFilter === 'thales_only';
 
-    let minX = -a - 1;
-    let maxX = b + a + 1;
-    let minY = -b - 1;
-    let maxY = a + b + 1;
+    const margin = Math.max(a, b) * 0.16;
+    let minX = -a - margin;
+    let maxX = b + a + margin;
+    let minY = -b - margin;
+    let maxY = a + b + margin;
 
     if (focusThalesOnly) {
       const { center, radius } = calc.circumcircle;
-      minX = Math.min(-0.8, center.x - radius - 0.9);
-      maxX = Math.max(b + 0.9, center.x + radius + 0.9);
-      minY = Math.min(-0.8, center.y - radius - 0.9);
-      maxY = Math.max(a + 0.9, center.y + radius + 1.1);
+      const padding = Math.max(radius * 0.12, margin);
+      minX = Math.min(-padding, center.x - radius - padding);
+      maxX = Math.max(b + padding, center.x + radius + padding);
+      minY = Math.min(-padding, center.y - radius - padding);
+      maxY = Math.max(a + padding, center.y + radius + padding);
     } else if (focusTriangleOnly) {
       const r2 = 2 * calc.incircle.radius;
-      minX = -0.8;
-      maxX = Math.max(b + 1.2, r2 + 1.6);
-      minY = -0.8;
-      maxY = Math.max(a + 1.2, r2 + 1.6);
+      const padding = Math.max(Math.max(a, b) * 0.12, r2 * 0.15);
+      minX = -padding;
+      maxX = Math.max(b + padding, r2 + padding);
+      minY = -padding;
+      maxY = Math.max(a + padding, r2 + padding);
     }
 
     const mathWidth = maxX - minX;
@@ -166,7 +170,7 @@ export const GeometryBoard: React.FC<GeometryBoardProps> = ({
 
     const fitScaleX = (dimensions.width * 0.78) / mathWidth;
     const fitScaleY = (dimensions.height * 0.78) / mathHeight;
-    const newScale = Math.min(80, Math.max(14, Math.min(fitScaleX, fitScaleY)));
+    const newScale = Math.min(10000, Math.max(0.001, Math.min(fitScaleX, fitScaleY)));
 
     setScale(newScale);
 
@@ -273,7 +277,7 @@ export const GeometryBoard: React.FC<GeometryBoardProps> = ({
     if (!svgRef.current) return;
 
     const zoomFactor = e.deltaY < 0 ? 1.1 : 0.9;
-    const newScale = Math.min(120, Math.max(12, scale * zoomFactor));
+    const newScale = Math.min(10000, Math.max(0.001, scale * zoomFactor));
 
     const rect = svgRef.current.getBoundingClientRect();
     const mouseX = e.clientX - rect.left;
@@ -377,6 +381,12 @@ export const GeometryBoard: React.FC<GeometryBoardProps> = ({
           >
             {t.board.grid}
           </button>
+          <label className="flex items-center gap-1 px-1 text-[10px] text-slate-500" title="Grid interval in mathematical units">
+            Grid step
+            <select aria-label="Grid step" className="rounded border border-slate-200 bg-white px-1 py-1 text-[10px]" value={manualGridStep ?? 'auto'} onChange={(e) => setManualGridStep(e.target.value === 'auto' ? null : Number(e.target.value))}>
+              <option value="auto">Auto</option><option value="0.25">0.25</option><option value="0.5">0.5</option><option value="1">1</option><option value="2">2</option><option value="5">5</option><option value="10">10</option>
+            </select>
+          </label>
           <button
             onClick={() => setShowLabels(!showLabels)}
             className={`px-2 py-1 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 ${
@@ -478,6 +488,7 @@ export const GeometryBoard: React.FC<GeometryBoardProps> = ({
           height={dimensions.height}
           origin={originOffset}
           scale={scale}
+          gridStep={manualGridStep}
           showGrid={showGrid}
           showAxes={true}
         />

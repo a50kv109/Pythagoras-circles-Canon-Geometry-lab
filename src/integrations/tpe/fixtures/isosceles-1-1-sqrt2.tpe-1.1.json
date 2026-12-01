@@ -1,0 +1,346 @@
+{
+  "tpeVersion": "1.1.0",
+  "tgpVersion": "1.0.0",
+  "identification": {
+    "tgpId": "TGP1-C-3dd008d1ac319460",
+    "deterministicDigest": "62c149c35ee6bf94339bee4eb68e4941ea3d70c6a76299e1f8be28204d09b144",
+    "domain": "CONTINUOUS",
+    "mode": "APPROXIMATE",
+    "modelVersion": "CANONICAL_OPPOSITE_SIDE_V1"
+  },
+  "inputProvenance": {
+    "rawInput": {
+      "mode": "PARTIAL",
+      "A": 1,
+      "B": 1
+    },
+    "knownParameters": [
+      "A",
+      "B"
+    ],
+    "reconstructedParameters": [
+      "C",
+      "alpha",
+      "beta",
+      "gamma",
+      "r",
+      "S",
+      "P",
+      "p"
+    ],
+    "units": {
+      "angleUnit": "deg"
+    },
+    "origin": "TRIANGLE_SOLVER"
+  },
+  "reconstruction": {
+    "A": 1,
+    "B": 1,
+    "C": 1.4142135623730951,
+    "alphaDeg": 45,
+    "alphaRad": 0.7853981633974483,
+    "betaDeg": 45,
+    "betaRad": 0.7853981633974483,
+    "gammaDeg": 90,
+    "gammaRad": 1.5707963267948966,
+    "r": 0.2928932188134525,
+    "S": 0.5,
+    "P": 3.414213562373095,
+    "p": 1.7071067811865475,
+    "mode": "APPROXIMATE",
+    "isExact": false,
+    "legOrdering": "A_EQ_B",
+    "knownParameters": [
+      "A",
+      "B"
+    ],
+    "reconstructedParameters": [
+      "C",
+      "alpha",
+      "beta",
+      "gamma",
+      "r",
+      "S",
+      "P",
+      "p"
+    ],
+    "externalRef": null,
+    "origin": "TRIANGLE_SOLVER"
+  },
+  "canonicalGeometry": {
+    "notationStandard": "CANONICAL_OPPOSITE_SIDE_V1",
+    "frameType": "CANONICAL_STANDARD",
+    "A": 1,
+    "B": 1,
+    "C": 1.4142135623730951,
+    "alphaDeg": 45,
+    "alphaRad": 0.7853981633974483,
+    "betaDeg": 45,
+    "betaRad": 0.7853981633974483,
+    "gammaDeg": 90,
+    "gammaRad": 1.5707963267948966,
+    "perimeter": 3.414213562373095,
+    "semiperimeter": 1.7071067811865475,
+    "area": 0.5,
+    "shapeRatio": 1,
+    "legOrdering": "A_EQ_B",
+    "vertices": {
+      "A": {
+        "x": 0,
+        "y": 1
+      },
+      "B": {
+        "x": 1,
+        "y": 0
+      },
+      "C": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "canonicalVertices": {
+      "A": {
+        "x": 0,
+        "y": 1
+      },
+      "B": {
+        "x": 1,
+        "y": 0
+      },
+      "C": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "incircle": {
+      "id": "Ki",
+      "r": 0.2928932188134525,
+      "diameter": 0.585786437626905,
+      "center": {
+        "x": 0.2928932188134525,
+        "y": 0.2928932188134525
+      },
+      "area": 0.2695060422263236,
+      "circumference": 1.8403023690212201,
+      "touchPoints": {
+        "Ta": {
+          "x": 0.2928932188134525,
+          "y": 0
+        },
+        "Tb": {
+          "x": 0,
+          "y": 0.2928932188134525
+        },
+        "Tc": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "tangentSegA": 0.7071067811865475,
+      "tangentSegB": 0.7071067811865475,
+      "tangentSegC": 0.2928932188134525,
+      "tangencyResiduals": {
+        "distA": 0,
+        "distB": 0,
+        "distC": 0,
+        "maxPerpResidual": 0,
+        "isInsideTriangle": true
+      }
+    },
+    "incenterPartition": {
+      "subtriangleAreaA": 0.14644660940672624,
+      "subtriangleAreaB": 0.14644660940672624,
+      "subtriangleAreaC": 0.20710678118654754,
+      "areaSum": 0.5,
+      "productPR": 0.5,
+      "arcAngleADeg": 135,
+      "arcAngleBDeg": 135,
+      "arcAngleCDeg": 90,
+      "partitionResidual": 0
+    },
+    "legacyOabMapping": {
+      "O": {
+        "x": 0,
+        "y": 0
+      },
+      "A_legacy": {
+        "x": 0,
+        "y": 1
+      },
+      "B_legacy": {
+        "x": 1,
+        "y": 0
+      },
+      "legOA": 1,
+      "legOB": 1,
+      "note": "Legacy OAB frame maps O->C(0,0), legOA=|OA|=sideB, legOB=|OB|=sideA."
+    },
+    "isExact": false
+  },
+  "classification": {
+    "status": "NOT_APPLICABLE",
+    "reason": "M1-M5 discrete classification applies strictly to exact positive integer Pythagorean triples. This triangle is in CONTINUOUS/APPROXIMATE mode.",
+    "classification": null
+  },
+  "verification": {
+    "isValid": true,
+    "mode": "APPROXIMATE",
+    "checksPassed": 10,
+    "totalChecks": 10,
+    "errors": [],
+    "warnings": []
+  },
+  "reproducibility": {
+    "algorithmId": "TPE_SOLVER_1.1.0",
+    "mathModelVersion": "CANONICAL_OPPOSITE_SIDE_V1",
+    "deterministicDigest": "62c149c35ee6bf94339bee4eb68e4941ea3d70c6a76299e1f8be28204d09b144"
+  },
+  "tgpPassport": {
+    "metadata": {
+      "schema": "tgp.triangle-geometry-passport",
+      "specVersion": "1.0.0",
+      "exactness": "APPROXIMATE_FLOAT64"
+    },
+    "identification": {
+      "tgpId": "TGP1-C-3dd008d1ac319460",
+      "domain": "CONTINUOUS",
+      "externalRef": null
+    },
+    "tolerance": {
+      "absTol": 1e-9,
+      "relTol": 1e-9
+    },
+    "geometry": {
+      "a": 1,
+      "b": 1,
+      "c": 1.4142135623730951,
+      "legOrdering": "A_EQ_B",
+      "perimeter": 3.414213562373095,
+      "semiPerimeter": 1.7071067811865475,
+      "areaS": 0.5,
+      "subtriangleAreaA": 0.14644660940672624,
+      "subtriangleAreaB": 0.14644660940672624,
+      "subtriangleAreaC": 0.20710678118654754,
+      "angleAlphaRad": 0.7853981633974483,
+      "angleBetaRad": 0.7853981633974483,
+      "angleAlphaDeg": 45,
+      "angleBetaDeg": 45,
+      "shapeRatio": 1,
+      "shapeRatioDefinition": "a / b",
+      "formT": 1,
+      "asymQ": 0,
+      "sinA": 0.7071067811865475,
+      "cosA": 0.7071067811865475,
+      "tanA": 1,
+      "tanHalfA": 0.414213562373095,
+      "tanHalfB": 0.414213562373095
+    },
+    "incircle": {
+      "r": 0.2928932188134525,
+      "D": 0.585786437626905,
+      "twoRSquared": 0.1715728752538099,
+      "x": 0.41421356237309515,
+      "y": 0.41421356237309515,
+      "tangentSegA": 0.7071067811865475,
+      "tangentSegB": 0.7071067811865475,
+      "tangentSegC": 0.2928932188134523,
+      "normS": 5.82842712474619,
+      "normP": 11.65685424949238
+    },
+    "classification": null,
+    "invariants": {
+      "allPassed": true,
+      "checks": [
+        {
+          "id": "TGP-INV-01",
+          "name": "Positivity and strict triangle inequality",
+          "passed": true,
+          "detail": "Sides a, b, c > 0 satisfy strict triangle inequality and c > max(a, b)",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-02",
+          "name": "Pythagorean identity (a^2 + b^2 = c^2)",
+          "passed": true,
+          "detail": "a^2 + b^2 matches c^2 within tolerance",
+          "residual": "4.440892098500626e-16"
+        },
+        {
+          "id": "TGP-INV-03",
+          "name": "Right-triangle inradius identity (2r = a + b - c)",
+          "passed": true,
+          "detail": "Inradius r satisfies 2r = a + b - c and r*(a+b+c) = a*b",
+          "residual": "1.1102230246251565e-16"
+        },
+        {
+          "id": "TGP-INV-04",
+          "name": "Hyperbola shifts & diameter identity (D = 2r, xy = 2r^2)",
+          "passed": true,
+          "detail": "Incircle diameter and hyperbola shift identity xy = 2r^2 verified",
+          "residual": "8.326672684688674e-17"
+        },
+        {
+          "id": "TGP-INV-05",
+          "name": "Perimeter, semi-perimeter & tangent segment identities",
+          "passed": true,
+          "detail": "Perimeter P=2p and vertex tangent segments (p-a, p-b, r) verified",
+          "residual": "1.6653345369377348e-16"
+        },
+        {
+          "id": "TGP-INV-06",
+          "name": "Area and incenter subtriangle partition (S = ab/2 = pr = S_A+S_B+S_C)",
+          "passed": true,
+          "detail": "Total area matches ab/2, p*r, and subtriangle sum",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-07",
+          "name": "Trigonometric, angular & shapeRatio consistency",
+          "passed": true,
+          "detail": "sinA^2 + cosA^2 = 1, alpha + beta = 90 deg, and shapeRatio = a/b verified",
+          "residual": "2.220446049250313e-16"
+        },
+        {
+          "id": "TGP-INV-08",
+          "name": "Normalized incircle area/perimeter coupling (normP = 2 * normS)",
+          "passed": true,
+          "detail": "Dimensionless normS = S/r^2 and normP = P/r = 2*normS verified",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-09",
+          "name": "Continuous domain purity & leg ordering consistency",
+          "passed": true,
+          "detail": "CONTINUOUS mode strictly uses float64 with no discrete M1-M5 classification",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-10",
+          "name": "Passport content integrity (tgpId digest)",
+          "passed": true,
+          "detail": "Deterministic tgpId \"TGP1-C-3dd008d1ac319460\" matches passport payload",
+          "residual": "0"
+        }
+      ]
+    },
+    "provenance": {
+      "producer": "tpe-engine",
+      "constructionMethod": "CONTINUOUS_LEGS",
+      "sourceStandard": "tgp.triangle-geometry-passport@1.0.0",
+      "sourceIds": [],
+      "notes": null
+    },
+    "validation": {
+      "status": "VALID",
+      "isValid": true,
+      "schemaCompatible": true,
+      "versionCompatible": true,
+      "domain": "CONTINUOUS",
+      "exactness": "APPROXIMATE_FLOAT64",
+      "errors": [],
+      "warnings": [],
+      "invariantCount": 10,
+      "passedInvariantCount": 10
+    }
+  }
+}

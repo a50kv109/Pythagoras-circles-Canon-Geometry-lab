@@ -24,6 +24,8 @@ import { InvariantsPanel } from './components/panels/InvariantsPanel.tsx';
 import { ComparisonModal } from './components/panels/ComparisonModal.tsx';
 import { TestRunnerModal } from './components/panels/TestRunnerModal.tsx';
 import { HelpModal } from './components/panels/HelpModal.tsx';
+import { TpePassportPanel } from './components/panels/TpePassportPanel.tsx';
+import type { PassportImportResult } from './integrations/tpe/types.ts';
 import {
   DiscretizationMode,
   discretizeArcAngular,
@@ -41,6 +43,9 @@ export default function App() {
   // Primary triangle legs state: Default Egyptian (3, 4, 5) with a=4, b=3
   const [a, setA] = useState<number>(4);
   const [b, setB] = useState<number>(3);
+  const [geometryOrigin, setGeometryOrigin] = useState<'manual' | 'imported' | 'modified'>('manual');
+  const manualSnapshotRef = useRef<{ a: number; b: number } | null>(null);
+  const markGeometryModified = useCallback(() => setGeometryOrigin((origin) => origin === 'imported' ? 'modified' : origin), []);
 
   // History stack for Undo / Redo (unified state keeps pushHistory callback identity stable)
   const [historyState, setHistoryState] = useState<{
@@ -128,37 +133,40 @@ export default function App() {
 
   const clampVal = (val: number) => {
     if (!Number.isFinite(val)) return 1;
-    return Math.max(0.2, Math.min(15, Math.round(val * 1e6) / 1e6));
+    return Math.max(1e-6, Math.min(1e6, Math.round(val * 1e9) / 1e9));
   };
 
   const handleChangeA = useCallback(
     (newA: number, recordHistory = true) => {
       const clamped = clampVal(newA);
+      markGeometryModified();
       setA(clamped);
       setLegMutationToken((n) => n + 1);
       if (recordHistory) {
         pushHistory(clamped, latestGeomRef.current.b);
       }
     },
-    [pushHistory]
+    [pushHistory, markGeometryModified]
   );
 
   const handleChangeB = useCallback(
     (newB: number, recordHistory = true) => {
       const clamped = clampVal(newB);
+      markGeometryModified();
       setB(clamped);
       setLegMutationToken((n) => n + 1);
       if (recordHistory) {
         pushHistory(latestGeomRef.current.a, clamped);
       }
     },
-    [pushHistory]
+    [pushHistory, markGeometryModified]
   );
 
   const handleSetBoth = useCallback(
     (newA: number, newB: number, recordHistory = true) => {
       const clampedA = clampVal(newA);
       const clampedB = clampVal(newB);
+      markGeometryModified();
       setA(clampedA);
       setB(clampedB);
       setLegMutationToken((n) => n + 1);
@@ -166,7 +174,7 @@ export default function App() {
         pushHistory(clampedA, clampedB);
       }
     },
-    [pushHistory]
+    [pushHistory, markGeometryModified]
   );
 
   const handleChangeT = useCallback(
@@ -184,6 +192,7 @@ export default function App() {
       const { a: nextA, b: nextB } = legsFromRatioAndHypotenuse(targetT, refC, 0.2, 15);
       const clampedA = clampVal(nextA);
       const clampedB = clampVal(nextB);
+      markGeometryModified();
       setA(clampedA);
       setB(clampedB);
       if (recordHistory) {
@@ -194,7 +203,7 @@ export default function App() {
       }
       setGraphMutationToken((n) => n + 1);
     },
-    [pushHistory]
+    [pushHistory, markGeometryModified]
   );
 
   const handleChangeLambda = useCallback(
@@ -206,6 +215,7 @@ export default function App() {
       const factor = targetLambda / currentLambda;
       const newA = clampVal(latestGeomRef.current.a * factor);
       const newB = clampVal(latestGeomRef.current.b * factor);
+      markGeometryModified();
       setA(newA);
       setB(newB);
       setLegMutationToken((n) => n + 1);
@@ -214,7 +224,7 @@ export default function App() {
         pushHistory(newA, newB);
       }
     },
-    [pushHistory]
+    [pushHistory, markGeometryModified]
   );
 
   const handleChangeArcPhi = useCallback(
@@ -225,6 +235,7 @@ export default function App() {
       const sample = triangleFromPhysicalArcAngle(clampedR, clampedPhi);
       const nextA = Math.max(0.1, Math.min(150, Math.round(sample.triangle.a * 1e6) / 1e6));
       const nextB = Math.max(0.1, Math.min(150, Math.round(sample.triangle.b * 1e6) / 1e6));
+      markGeometryModified();
       setA(nextA);
       setB(nextB);
       setLegMutationToken((n) => n + 1);
@@ -233,11 +244,34 @@ export default function App() {
         pushHistory(nextA, nextB);
       }
     },
-    [pushHistory]
+    [pushHistory, markGeometryModified]
   );
 
   const handleCommitDrag = useCallback(() => {
     pushHistory(latestGeomRef.current.a, latestGeomRef.current.b);
+  }, [pushHistory]);
+
+  const handleApplyPassport = useCallback((result: PassportImportResult) => {
+    const triangle = result.triangle;
+    if (!triangle || !result.diagnostics.mathematicalValid || result.diagnostics.digestValid !== true) return;
+    if (!manualSnapshotRef.current) manualSnapshotRef.current = { a: latestGeomRef.current.a, b: latestGeomRef.current.b };
+    setA(triangle.runtimeA);
+    setB(triangle.runtimeB);
+    pushHistory(triangle.runtimeA, triangle.runtimeB);
+    setGeometryOrigin('imported');
+    setLegMutationToken((n) => n + 1);
+    setGraphMutationToken((n) => n + 1);
+  }, [pushHistory]);
+
+  const handleRestoreManual = useCallback(() => {
+    const previous = manualSnapshotRef.current;
+    if (!previous) return;
+    setA(previous.a);
+    setB(previous.b);
+    pushHistory(previous.a, previous.b);
+    setGeometryOrigin('manual');
+    setLegMutationToken((n) => n + 1);
+    setGraphMutationToken((n) => n + 1);
   }, [pushHistory]);
 
   const canUndo = historyState.index > 0;
@@ -248,24 +282,26 @@ export default function App() {
       if (prev.index <= 0) return prev;
       const prevIdx = prev.index - 1;
       const entry = prev.entries[prevIdx];
+      markGeometryModified();
       setA(entry.a);
       setB(entry.b);
       setLegMutationToken((n) => n + 1);
       return { ...prev, index: prevIdx };
     });
-  }, []);
+  }, [markGeometryModified]);
 
   const handleRedo = useCallback(() => {
     setHistoryState((prev) => {
       if (prev.index >= prev.entries.length - 1) return prev;
       const nextIdx = prev.index + 1;
       const entry = prev.entries[nextIdx];
+      markGeometryModified();
       setA(entry.a);
       setB(entry.b);
       setLegMutationToken((n) => n + 1);
       return { ...prev, index: nextIdx };
     });
-  }, []);
+  }, [markGeometryModified]);
 
   const handleReset = useCallback(() => {
     handleSetBoth(4, 3, true);
@@ -416,6 +452,7 @@ export default function App() {
             aria-label={t.aria.panelAside}
             className="flex-1 lg:flex-[1] h-[55vh] lg:h-full overflow-y-auto bg-slate-50/70 p-4 space-y-4"
           >
+            <TpePassportPanel currentA={a} currentB={b} geometryOrigin={geometryOrigin} onApply={handleApplyPassport} onRestoreManual={handleRestoreManual} />
             {activeModule !== 'arc_classification' &&
               activeModule !== 'arc_angle_analysis' &&
               activeModule !== 'incircle_arc_distribution' &&

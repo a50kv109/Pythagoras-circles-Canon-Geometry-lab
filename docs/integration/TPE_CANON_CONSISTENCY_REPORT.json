@@ -1,0 +1,2531 @@
+{
+  "tolerance": 1e-9,
+  "samples": [
+    {
+      "sample": "1-100",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "CONTINUOUS",
+      "mapping": {
+        "sideA": 1,
+        "sideB": 100,
+        "runtimeA": 100,
+        "runtimeB": 1
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 1,
+          "canon": 1,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 100,
+          "canon": 100,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.0000000000000001e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 100.00499987500625,
+          "canon": 100.00499987500623,
+          "absoluteResidual": 1.4210854715202004e-14,
+          "relativeResidual": 1.4210144225752508e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.0000499987500626e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 0.5729386976834859,
+          "canon": 0.5729386976834859,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 89.42706130231652,
+          "canon": 89.42706130231652,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 8.942706130231652e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 50,
+          "canon": 50,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.0000000000000004e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 201.00499987500626,
+          "canon": 201.00499987500623,
+          "absoluteResidual": 2.842170943040401e-14,
+          "relativeResidual": 1.413980221789402e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.0100499987500628e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 100.50249993750313,
+          "canon": 100.50249993750312,
+          "absoluteResidual": 1.4210854715202004e-14,
+          "relativeResidual": 1.413980221789402e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.0050249993750314e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 0.9949752518560953,
+          "canon": 0.9949752518560955,
+          "absoluteResidual": 2.220446049250313e-16,
+          "relativeResidual": 2.2316595765654873e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 0.5024748143904674,
+          "canon": 0.5024748143904674,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 0.7775640120755962,
+          "canon": 0.7775640120755964,
+          "absoluteResidual": 2.220446049250313e-16,
+          "relativeResidual": 2.8556440560091617e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "100-1",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "CONTINUOUS",
+      "mapping": {
+        "sideA": 100,
+        "sideB": 1,
+        "runtimeA": 1,
+        "runtimeB": 100
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 100,
+          "canon": 100,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.0000000000000001e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 1,
+          "canon": 1,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 100.00499987500625,
+          "canon": 100.00499987500623,
+          "absoluteResidual": 1.4210854715202004e-14,
+          "relativeResidual": 1.4210144225752508e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.0000499987500626e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 89.42706130231652,
+          "canon": 89.42706130231652,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 8.942706130231652e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 0.5729386976834859,
+          "canon": 0.5729386976834859,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 50,
+          "canon": 50,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.0000000000000004e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 201.00499987500626,
+          "canon": 201.00499987500623,
+          "absoluteResidual": 2.842170943040401e-14,
+          "relativeResidual": 1.413980221789402e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.0100499987500628e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 100.50249993750313,
+          "canon": 100.50249993750312,
+          "absoluteResidual": 1.4210854715202004e-14,
+          "relativeResidual": 1.413980221789402e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.0050249993750314e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 0.4975000624968752,
+          "canon": 0.49750006249687523,
+          "absoluteResidual": 5.551115123125783e-17,
+          "relativeResidual": 1.115801894630043e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 0.5024748143904674,
+          "canon": 0.5024748143904674,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 0.9949752518560953,
+          "canon": 0.9949752518560955,
+          "absoluteResidual": 2.220446049250313e-16,
+          "relativeResidual": 2.2316595765654873e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 0.7775640120755962,
+          "canon": 0.7775640120755964,
+          "absoluteResidual": 2.220446049250313e-16,
+          "relativeResidual": 2.8556440560091617e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "3-4-5",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "DISCRETE",
+      "mapping": {
+        "sideA": 3,
+        "sideB": 4,
+        "runtimeA": 4,
+        "runtimeB": 3
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 4,
+          "canon": 4,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 4e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 5,
+          "canon": 5,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 36.86989764584402,
+          "canon": 36.86989764584402,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.686989764584402e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 53.13010235415598,
+          "canon": 53.13010235415598,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.313010235415598e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 1,
+          "canon": 1,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 6,
+          "canon": 6,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 6.000000000000001e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 12,
+          "canon": 12,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.2000000000000002e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 6,
+          "canon": 6,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 6.000000000000001e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 1,
+          "canon": 1,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 1,
+          "canon": 1,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 1,
+          "canon": 1,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 1,
+          "canon": 1,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 1.8,
+          "canon": 1.8,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.8000000000000002e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 1.6,
+          "canon": 1.6,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.6000000000000003e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 3.141592653589793,
+          "canon": 3.141592653589793,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.141592653589793e-9,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "5-12-13",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "DISCRETE",
+      "mapping": {
+        "sideA": 5,
+        "sideB": 12,
+        "runtimeA": 12,
+        "runtimeB": 5
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 5,
+          "canon": 5,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 12,
+          "canon": 12,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.2000000000000002e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 13,
+          "canon": 13,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.3e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 22.619864948040426,
+          "canon": 22.61986494804043,
+          "absoluteResidual": 3.552713678800501e-15,
+          "relativeResidual": 1.5706166623723695e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.261986494804043e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 67.38013505195957,
+          "canon": 67.38013505195958,
+          "absoluteResidual": 1.4210854715202004e-14,
+          "relativeResidual": 2.1090570246324724e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 6.73801350519596e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 30,
+          "canon": 30,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 30,
+          "canon": 30,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 15,
+          "canon": 15,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.5000000000000002e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 3.8461538461538463,
+          "canon": 3.8461538461538463,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.846153846153846e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 2.769230769230769,
+          "canon": 2.769230769230769,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.7692307692307695e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 12.566370614359172,
+          "canon": 12.566370614359172,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.2566370614359173e-8,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "6-8-10",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "DISCRETE",
+      "mapping": {
+        "sideA": 6,
+        "sideB": 8,
+        "runtimeA": 8,
+        "runtimeB": 6
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 6,
+          "canon": 6,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 6.000000000000001e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 8,
+          "canon": 8,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 8e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 10,
+          "canon": 10,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 36.86989764584402,
+          "canon": 36.86989764584402,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.686989764584402e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 53.13010235415598,
+          "canon": 53.13010235415598,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.313010235415598e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 24,
+          "canon": 24,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.4000000000000003e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 24,
+          "canon": 24,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.4000000000000003e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 12,
+          "canon": 12,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.2000000000000002e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 2,
+          "canon": 2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 3.6,
+          "canon": 3.6,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.6000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 3.2,
+          "canon": 3.2,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.2000000000000005e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 12.566370614359172,
+          "canon": 12.566370614359172,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.2566370614359173e-8,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "7-24-25",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "DISCRETE",
+      "mapping": {
+        "sideA": 7,
+        "sideB": 24,
+        "runtimeA": 24,
+        "runtimeB": 7
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 7,
+          "canon": 7,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 7.000000000000001e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 24,
+          "canon": 24,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.4000000000000003e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 25,
+          "canon": 25,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.5000000000000002e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 16.26020470831196,
+          "canon": 16.26020470831196,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.626020470831196e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 73.73979529168804,
+          "canon": 73.73979529168804,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 7.373979529168805e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 84,
+          "canon": 84,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 8.400000000000001e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 56,
+          "canon": 56,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.6000000000000005e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 28,
+          "canon": 28,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.8000000000000003e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 5.88,
+          "canon": 5.88,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.88e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 3.84,
+          "canon": 3.84,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.84e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 28.274333882308138,
+          "canon": 28.274333882308138,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.827433388230814e-8,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "8-15-17",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "DISCRETE",
+      "mapping": {
+        "sideA": 8,
+        "sideB": 15,
+        "runtimeA": 15,
+        "runtimeB": 8
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 8,
+          "canon": 8,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 8e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 15,
+          "canon": 15,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.5000000000000002e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 17,
+          "canon": 17,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.7e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 28.072486935852957,
+          "canon": 28.072486935852957,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.807248693585296e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 61.92751306414704,
+          "canon": 61.92751306414704,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 6.192751306414704e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 60,
+          "canon": 60,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 6.000000000000001e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 40,
+          "canon": 40,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 4e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 20,
+          "canon": 20,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 3,
+          "canon": 3,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.0000000000000004e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 5.647058823529411,
+          "canon": 5.647058823529411,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.647058823529411e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 4.411764705882353,
+          "canon": 4.411764705882353,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 4.411764705882354e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 28.274333882308138,
+          "canon": 28.274333882308138,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.827433388230814e-8,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "asymmetric-1e-3-250",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "CONTINUOUS",
+      "mapping": {
+        "sideA": 0.001,
+        "sideB": 250,
+        "runtimeA": 250,
+        "runtimeB": 0.001
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 0.001,
+          "canon": 0.001,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 250,
+          "canon": 250,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.5000000000000004e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 250.000000002,
+          "canon": 250.000000002,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.5000000000200005e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 0.00022918311805110697,
+          "canon": 0.00022918311805110697,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 89.99977081688195,
+          "canon": 89.99977081688195,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 8.999977081688196e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 0.125,
+          "canon": 0.125,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 500.001000002,
+          "canon": 500.001000002,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.000010000020001e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 250.000500001,
+          "canon": 250.000500001,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.5000050000100003e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 0.000999997999996,
+          "canon": 0.000999997999996,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 0.000500000999996,
+          "canon": 0.000500000999996,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 7.853950218079362e-7,
+          "canon": 7.853950218079362e-7,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "asymmetric-250-1e-3",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "CONTINUOUS",
+      "mapping": {
+        "sideA": 250,
+        "sideB": 0.001,
+        "runtimeA": 0.001,
+        "runtimeB": 250
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 250,
+          "canon": 250,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.5000000000000004e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 0.001,
+          "canon": 0.001,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 250.000000002,
+          "canon": 250.000000002,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.5000000000200005e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 89.99977081688195,
+          "canon": 89.99977081688195,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 8.999977081688196e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 0.00022918311805110697,
+          "canon": 0.00022918311805110697,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 0.125,
+          "canon": 0.125,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 500.001000002,
+          "canon": 500.001000002,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.000010000020001e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 250.000500001,
+          "canon": 250.000500001,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 2.5000050000100003e-7,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 0.000499999,
+          "canon": 0.000499999,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 0.000500000999996,
+          "canon": 0.000500000999996,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 0.000999997999996,
+          "canon": 0.000999997999996,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 7.853950218079362e-7,
+          "canon": 7.853950218079362e-7,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "isosceles-1-1-sqrt2",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "CONTINUOUS",
+      "mapping": {
+        "sideA": 1,
+        "sideB": 1,
+        "runtimeA": 1,
+        "runtimeB": 1
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 1,
+          "canon": 1,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 1,
+          "canon": 1,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 1.4142135623730951,
+          "canon": 1.4142135623730951,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.4142135623730953e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 45,
+          "canon": 45,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 4.5000000000000006e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 45,
+          "canon": 45,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 4.5000000000000006e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 0.2928932188134525,
+          "canon": 0.2928932188134525,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 0.5,
+          "canon": 0.5,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 3.414213562373095,
+          "canon": 3.414213562373095,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.4142135623730952e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 1.7071067811865475,
+          "canon": 1.7071067811865475,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1.7071067811865476e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 0.2928932188134525,
+          "canon": 0.2928932188134525,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 0.2928932188134525,
+          "canon": 0.2928932188134525,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 0.2928932188134525,
+          "canon": 0.2928932188134525,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 0.2928932188134525,
+          "canon": 0.2928932188134525,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 0.5,
+          "canon": 0.5,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 0.5,
+          "canon": 0.5,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 0.2695060422263236,
+          "canon": 0.2695060422263236,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "large-3e6-4e6",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "DISCRETE",
+      "mapping": {
+        "sideA": 3000000,
+        "sideB": 4000000,
+        "runtimeA": 4000000,
+        "runtimeB": 3000000
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 3000000,
+          "canon": 3000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.003,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 4000000,
+          "canon": 4000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.004,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 5000000,
+          "canon": 5000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.005,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 36.86989764584402,
+          "canon": 36.86989764584402,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.686989764584402e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 53.13010235415598,
+          "canon": 53.13010235415598,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.313010235415598e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 1000000,
+          "canon": 1000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.001,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 6000000000000,
+          "canon": 6000000000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 6000,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 12000000,
+          "canon": 12000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.012,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 6000000,
+          "canon": 6000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.006,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 1000000,
+          "canon": 1000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.001,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 1000000,
+          "canon": 1000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.001,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 1000000,
+          "canon": 1000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.001,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 1000000,
+          "canon": 1000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.001,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 1800000,
+          "canon": 1800000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0018000000000000002,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 1600000,
+          "canon": 1600000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0016,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 3141592653589.793,
+          "canon": 3141592653589.793,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3141.5926535897934,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "large-continuous-3000000.25-4000000",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "CONTINUOUS",
+      "mapping": {
+        "sideA": 3000000.25,
+        "sideB": 4000000,
+        "runtimeA": 4000000,
+        "runtimeB": 3000000.25
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 3000000.25,
+          "canon": 3000000.25,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0030000002500000004,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 4000000,
+          "canon": 4000000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.004,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 5000000.150000004,
+          "canon": 5000000.150000003,
+          "absoluteResidual": 9.313225746154785e-10,
+          "relativeResidual": 1.8626450933516028e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.005000000150000005,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 36.869899937675136,
+          "canon": 36.86989993767513,
+          "absoluteResidual": 7.105427357601002e-15,
+          "relativeResidual": 1.927162094177639e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.686989993767514e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 53.13010006232487,
+          "canon": 53.13010006232487,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.3130100062324875e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 1000000.049999998,
+          "canon": 1000000.0499999982,
+          "absoluteResidual": 2.3283064365386963e-10,
+          "relativeResidual": 2.3283063201233843e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0010000000499999983,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 6000000500000,
+          "canon": 6000000500000,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 6000.0005,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 12000000.400000004,
+          "canon": 12000000.400000002,
+          "absoluteResidual": 1.862645149230957e-9,
+          "relativeResidual": 1.5522042392856558e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.012000000400000006,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 6000000.200000002,
+          "canon": 6000000.200000001,
+          "absoluteResidual": 9.313225746154785e-10,
+          "relativeResidual": 1.5522042392856558e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.006000000200000003,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 1000000.049999998,
+          "canon": 1000000.0499999982,
+          "absoluteResidual": 2.3283064365386963e-10,
+          "relativeResidual": 2.3283063201233843e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0010000000499999983,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 1000000.049999998,
+          "canon": 1000000.0499999982,
+          "absoluteResidual": 2.3283064365386963e-10,
+          "relativeResidual": 2.3283063201233843e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0010000000499999983,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 1000000.049999998,
+          "canon": 1000000.0499999982,
+          "absoluteResidual": 2.3283064365386963e-10,
+          "relativeResidual": 2.3283063201233843e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0010000000499999983,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 1000000.049999998,
+          "canon": 1000000.0499999982,
+          "absoluteResidual": 2.3283064365386963e-10,
+          "relativeResidual": 2.3283063201233843e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0010000000499999983,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 1800000.0659999952,
+          "canon": 1800000.0659999957,
+          "absoluteResidual": 4.656612873077393e-10,
+          "relativeResidual": 2.587007056852743e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0018000000659999958,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 1600000.111999997,
+          "canon": 1600000.1119999974,
+          "absoluteResidual": 4.656612873077393e-10,
+          "relativeResidual": 2.9103828419465763e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 0.0016000001119999975,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 3141592967749.053,
+          "canon": 3141592967749.055,
+          "absoluteResidual": 0.001953125,
+          "relativeResidual": 6.216989342828234e-16,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3141.5929677490553,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    },
+    {
+      "sample": "small-3e-6-4e-6",
+      "format": "TPE 1.1.0 / embedded TGP 1.0",
+      "domain": "CONTINUOUS",
+      "mapping": {
+        "sideA": 0.000003,
+        "sideB": 0.000004,
+        "runtimeA": 0.000004,
+        "runtimeB": 0.000003
+      },
+      "checks": [
+        {
+          "metric": "A",
+          "tpe": 0.000003,
+          "canon": 0.000003,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "B",
+          "tpe": 0.000004,
+          "canon": 0.000004,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "C",
+          "tpe": 0.0000049999999999999996,
+          "canon": 0.0000049999999999999996,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "alphaDeg",
+          "tpe": 36.86989764584402,
+          "canon": 36.86989764584402,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 3.686989764584402e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "betaDeg",
+          "tpe": 53.13010235415598,
+          "canon": 53.13010235415598,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 5.313010235415598e-8,
+          "result": "PASS"
+        },
+        {
+          "metric": "inradius",
+          "tpe": 0.000001,
+          "canon": 0.000001,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "area",
+          "tpe": 6e-12,
+          "canon": 6e-12,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "perimeter",
+          "tpe": 0.000012,
+          "canon": 0.000012,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "semiperimeter",
+          "tpe": 0.000006,
+          "canon": 0.000006,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterX",
+          "tpe": 0.000001,
+          "canon": 0.000001,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incenterY",
+          "tpe": 0.000001,
+          "canon": 0.000001,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaX",
+          "tpe": 0.000001,
+          "canon": 0.000001,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTaY",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbX",
+          "tpe": 0,
+          "canon": 0,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTbY",
+          "tpe": 0.000001,
+          "canon": 0.000001,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcX",
+          "tpe": 0.0000018,
+          "canon": 0.0000018,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "tangencyTcY",
+          "tpe": 0.0000016,
+          "canon": 0.0000016,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        },
+        {
+          "metric": "incircleArea",
+          "tpe": 3.1415926535897927e-12,
+          "canon": 3.1415926535897927e-12,
+          "absoluteResidual": 0,
+          "relativeResidual": 0,
+          "tolerance": 1e-9,
+          "allowedAbsoluteResidual": 1e-9,
+          "result": "PASS"
+        }
+      ],
+      "overall": "PASS"
+    }
+  ],
+  "unsupportedByTPEPassport": [
+    "Canon exterior-square areas",
+    "Canon four-circle and Thales-circle model outputs"
+  ]
+}

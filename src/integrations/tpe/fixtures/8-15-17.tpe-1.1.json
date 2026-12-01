@@ -1,0 +1,494 @@
+{
+  "tpeVersion": "1.1.0",
+  "tgpVersion": "1.0.0",
+  "identification": {
+    "tgpId": "TGP1-D-82b21a7fbd63ab83",
+    "deterministicDigest": "b262df5bada8961621c9cf36c0c73c92fee7f14b1cdb63ddf9ed43bafd44f9c5",
+    "domain": "DISCRETE",
+    "mode": "EXACT",
+    "modelVersion": "CANONICAL_OPPOSITE_SIDE_V1"
+  },
+  "inputProvenance": {
+    "rawInput": {
+      "mode": "PARTIAL",
+      "A": 8,
+      "B": 15
+    },
+    "knownParameters": [
+      "A",
+      "B"
+    ],
+    "reconstructedParameters": [
+      "C",
+      "alpha",
+      "beta",
+      "gamma",
+      "r",
+      "S",
+      "P",
+      "p"
+    ],
+    "units": {
+      "angleUnit": "deg"
+    },
+    "origin": "TRIANGLE_SOLVER"
+  },
+  "reconstruction": {
+    "A": 8,
+    "B": 15,
+    "C": 17,
+    "alphaDeg": 28.072486935852957,
+    "alphaRad": 0.4899573262537283,
+    "betaDeg": 61.92751306414704,
+    "betaRad": 1.0808390005411683,
+    "gammaDeg": 90,
+    "gammaRad": 1.5707963267948966,
+    "r": 3,
+    "S": 60,
+    "P": 40,
+    "p": 20,
+    "mode": "EXACT",
+    "isExact": true,
+    "exactValues": {
+      "A": "8",
+      "B": "15",
+      "C": "17",
+      "r": "3",
+      "S": "60",
+      "P": "40",
+      "p": "20"
+    },
+    "legOrdering": "A_LT_B",
+    "knownParameters": [
+      "A",
+      "B"
+    ],
+    "reconstructedParameters": [
+      "C",
+      "alpha",
+      "beta",
+      "gamma",
+      "r",
+      "S",
+      "P",
+      "p"
+    ],
+    "externalRef": null,
+    "origin": "TRIANGLE_SOLVER"
+  },
+  "canonicalGeometry": {
+    "notationStandard": "CANONICAL_OPPOSITE_SIDE_V1",
+    "frameType": "CANONICAL_STANDARD",
+    "A": 8,
+    "B": 15,
+    "C": 17,
+    "alphaDeg": 28.072486935852957,
+    "alphaRad": 0.4899573262537283,
+    "betaDeg": 61.92751306414704,
+    "betaRad": 1.0808390005411683,
+    "gammaDeg": 90,
+    "gammaRad": 1.5707963267948966,
+    "perimeter": 40,
+    "semiperimeter": 20,
+    "area": 60,
+    "shapeRatio": 0.5333333333333333,
+    "legOrdering": "A_LT_B",
+    "vertices": {
+      "A": {
+        "x": 0,
+        "y": 15
+      },
+      "B": {
+        "x": 8,
+        "y": 0
+      },
+      "C": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "canonicalVertices": {
+      "A": {
+        "x": 0,
+        "y": 15
+      },
+      "B": {
+        "x": 8,
+        "y": 0
+      },
+      "C": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "incircle": {
+      "id": "Ki",
+      "r": 3,
+      "diameter": 6,
+      "center": {
+        "x": 3,
+        "y": 3
+      },
+      "area": 28.274333882308138,
+      "circumference": 18.84955592153876,
+      "touchPoints": {
+        "Ta": {
+          "x": 3,
+          "y": 0
+        },
+        "Tb": {
+          "x": 0,
+          "y": 3
+        },
+        "Tc": {
+          "x": 5.647058823529411,
+          "y": 4.411764705882353
+        }
+      },
+      "tangentSegA": 12,
+      "tangentSegB": 5,
+      "tangentSegC": 3,
+      "tangencyResiduals": {
+        "distA": 0,
+        "distB": 0,
+        "distC": 4.440892098500626e-16,
+        "maxPerpResidual": 4.440892098500626e-16,
+        "isInsideTriangle": true
+      }
+    },
+    "incenterPartition": {
+      "subtriangleAreaA": 12,
+      "subtriangleAreaB": 22.5,
+      "subtriangleAreaC": 25.5,
+      "areaSum": 60,
+      "productPR": 60,
+      "arcAngleADeg": 151.92751306414704,
+      "arcAngleBDeg": 118.07248693585296,
+      "arcAngleCDeg": 90,
+      "partitionResidual": 0
+    },
+    "legacyOabMapping": {
+      "O": {
+        "x": 0,
+        "y": 0
+      },
+      "A_legacy": {
+        "x": 0,
+        "y": 15
+      },
+      "B_legacy": {
+        "x": 8,
+        "y": 0
+      },
+      "legOA": 15,
+      "legOB": 8,
+      "note": "Legacy OAB frame maps O->C(0,0), legOA=|OA|=sideB, legOB=|OB|=sideA."
+    },
+    "isExact": true,
+    "exactValues": {
+      "A": "8",
+      "B": "15",
+      "C": "17",
+      "r": "3",
+      "S": "60",
+      "P": "40",
+      "p": "20"
+    }
+  },
+  "classification": {
+    "status": "APPLICABLE",
+    "reason": "Exact integer Pythagorean triple belongs to M1-M5 class CL-R3-D6 (full class context attached).",
+    "classification": {
+      "taxonomy": "M1_M5_PYTHAGOREAN_INRADIUS",
+      "classId": "CL-R3-D6",
+      "tripleId": "PT-R3-K1-X2",
+      "primId": "PT-R3-K1-X2",
+      "k": "1",
+      "isPrimitive": true,
+      "primitiveRadius": "3",
+      "euclid": {
+        "m": "4",
+        "n": "1",
+        "u": "1",
+        "v": "3"
+      },
+      "sporn": {
+        "spornX": {
+          "num": "2",
+          "den": "3"
+        },
+        "spornY": {
+          "num": "3",
+          "den": "1"
+        },
+        "spornZone": "Z3_A3",
+        "rayBaseR0": "3",
+        "parityCase": "X0_EVEN"
+      },
+      "berggren": {
+        "appliesToPrimitiveAncestor": false,
+        "isRoot": false,
+        "canonWord": [
+          "A3"
+        ],
+        "rawWord": [
+          "A3"
+        ],
+        "treeDepth": "1",
+        "parentOperator": "A3",
+        "parentId": "PT-R1-K1-X1"
+      },
+      "classContext": {
+        "classPassportSpecVersion": "0.1",
+        "status": "COMPLETE",
+        "certificationStatus": "PROVEN_COMPLETE",
+        "totalClassCountN": "3",
+        "primitiveClassCountT": "2",
+        "omegaStar": "1",
+        "tauR": "2"
+      }
+    }
+  },
+  "verification": {
+    "isValid": true,
+    "mode": "EXACT",
+    "checksPassed": 10,
+    "totalChecks": 10,
+    "errors": [],
+    "warnings": []
+  },
+  "reproducibility": {
+    "algorithmId": "TPE_SOLVER_1.1.0",
+    "mathModelVersion": "CANONICAL_OPPOSITE_SIDE_V1",
+    "deterministicDigest": "b262df5bada8961621c9cf36c0c73c92fee7f14b1cdb63ddf9ed43bafd44f9c5"
+  },
+  "tgpPassport": {
+    "metadata": {
+      "schema": "tgp.triangle-geometry-passport",
+      "specVersion": "1.0.0",
+      "exactness": "EXACT_INTEGER_STRING"
+    },
+    "identification": {
+      "tgpId": "TGP1-D-82b21a7fbd63ab83",
+      "domain": "DISCRETE",
+      "externalRef": null
+    },
+    "tolerance": null,
+    "geometry": {
+      "a": "8",
+      "b": "15",
+      "c": "17",
+      "legOrdering": "A_LT_B",
+      "perimeter": "40",
+      "semiPerimeter": "20",
+      "areaS": "60",
+      "subtriangleAreaA": {
+        "num": "12",
+        "den": "1"
+      },
+      "subtriangleAreaB": {
+        "num": "45",
+        "den": "2"
+      },
+      "subtriangleAreaC": {
+        "num": "51",
+        "den": "2"
+      },
+      "shapeRatio": {
+        "num": "8",
+        "den": "15"
+      },
+      "shapeRatioDefinition": "a / b",
+      "formT": {
+        "num": "15",
+        "den": "8"
+      },
+      "asymQ": {
+        "num": "7",
+        "den": "23"
+      },
+      "sinA": {
+        "num": "8",
+        "den": "17"
+      },
+      "cosA": {
+        "num": "15",
+        "den": "17"
+      },
+      "tanA": {
+        "num": "8",
+        "den": "15"
+      },
+      "tanHalfA": {
+        "num": "1",
+        "den": "4"
+      },
+      "tanHalfB": {
+        "num": "3",
+        "den": "5"
+      }
+    },
+    "incircle": {
+      "r": "3",
+      "D": "6",
+      "twoRSquared": "18",
+      "x": "2",
+      "y": "9",
+      "tangentSegA": "12",
+      "tangentSegB": "5",
+      "tangentSegC": "3",
+      "normS": {
+        "num": "20",
+        "den": "3"
+      },
+      "normP": {
+        "num": "40",
+        "den": "3"
+      }
+    },
+    "classification": {
+      "taxonomy": "M1_M5_PYTHAGOREAN_INRADIUS",
+      "classId": "CL-R3-D6",
+      "tripleId": "PT-R3-K1-X2",
+      "primId": "PT-R3-K1-X2",
+      "k": "1",
+      "isPrimitive": true,
+      "primitiveRadius": "3",
+      "euclid": {
+        "m": "4",
+        "n": "1",
+        "u": "1",
+        "v": "3"
+      },
+      "sporn": {
+        "spornX": {
+          "num": "2",
+          "den": "3"
+        },
+        "spornY": {
+          "num": "3",
+          "den": "1"
+        },
+        "spornZone": "Z3_A3",
+        "rayBaseR0": "3",
+        "parityCase": "X0_EVEN"
+      },
+      "berggren": {
+        "appliesToPrimitiveAncestor": false,
+        "isRoot": false,
+        "canonWord": [
+          "A3"
+        ],
+        "rawWord": [
+          "A3"
+        ],
+        "treeDepth": "1",
+        "parentOperator": "A3",
+        "parentId": "PT-R1-K1-X1"
+      },
+      "classContext": {
+        "classPassportSpecVersion": "0.1",
+        "status": "COMPLETE",
+        "certificationStatus": "PROVEN_COMPLETE",
+        "totalClassCountN": "3",
+        "primitiveClassCountT": "2",
+        "omegaStar": "1",
+        "tauR": "2"
+      }
+    },
+    "invariants": {
+      "allPassed": true,
+      "checks": [
+        {
+          "id": "TGP-INV-01",
+          "name": "Positivity and strict triangle inequality",
+          "passed": true,
+          "detail": "Exact positive integers satisfy strict triangle inequality",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-02",
+          "name": "Exact Pythagorean identity (a^2 + b^2 = c^2)",
+          "passed": true,
+          "detail": "Exact BigInt check a^2 + b^2 === c^2 passed",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-03",
+          "name": "Exact inradius identity (2r = a + b - c)",
+          "passed": true,
+          "detail": "Exact BigInt check 2r === a + b - c and r(a+b+c) === ab passed",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-04",
+          "name": "Exact hyperbola shifts & diameter (D = 2r, xy = 2r^2)",
+          "passed": true,
+          "detail": "Exact BigInt shifts x, y and xy === 2r^2 verified",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-05",
+          "name": "Exact perimeter, semi-perimeter & tangent segments",
+          "passed": true,
+          "detail": "Exact P=2p and vertex tangent segments (p-a, p-b, r) verified",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-06",
+          "name": "Exact area & subtriangle partition (S = ab/2 = pr = S_A+S_B+S_C)",
+          "passed": true,
+          "detail": "Exact integer area matches subtriangle rational sum",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-07",
+          "name": "Exact rational trigonometric & shapeRatio invariants",
+          "passed": true,
+          "detail": "Exact rational sinA^2 + cosA^2 === 1 and shapeRatio === a/b verified",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-08",
+          "name": "Exact normalized Sporn coupling (normP = 2 * normS)",
+          "passed": true,
+          "detail": "Exact rational normP === 2 * normS verified",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-09",
+          "name": "Discrete ordering (a < b < c), domain purity & M1-M5 classification consistency",
+          "passed": true,
+          "detail": "Exact integer canonical ordering and classification (if present) verified",
+          "residual": "0"
+        },
+        {
+          "id": "TGP-INV-10",
+          "name": "Passport content integrity (tgpId digest)",
+          "passed": true,
+          "detail": "Deterministic tgpId \"TGP1-D-82b21a7fbd63ab83\" matches passport payload",
+          "residual": "0"
+        }
+      ]
+    },
+    "provenance": {
+      "producer": "tpe-engine",
+      "constructionMethod": "M1_M5_ADAPTER",
+      "sourceStandard": "tgp.triangle-geometry-passport@1.0.0",
+      "sourceIds": [],
+      "notes": null
+    },
+    "validation": {
+      "status": "VALID",
+      "isValid": true,
+      "schemaCompatible": true,
+      "versionCompatible": true,
+      "domain": "DISCRETE",
+      "exactness": "EXACT_INTEGER_STRING",
+      "errors": [],
+      "warnings": [],
+      "invariantCount": 10,
+      "passedInvariantCount": 10
+    }
+  }
+}
