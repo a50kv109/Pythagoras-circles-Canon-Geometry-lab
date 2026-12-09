@@ -32,8 +32,13 @@ B_mathematical_core:
     имеют общую высоту r, откуда отношение их площадей равно отношению сторон (L-01). Касательные отрезки
     t_A = r*tan(phi_A/2), t_B = r*tan(phi_B/2) при t_A + t_B = c и S_a^2 + S_b^2 = S_c^2 выводят законы L-04..L-06.
     Биссектрисы углов треугольника образуют между собой углы psi_X = 90 deg + X/2 (откуда psi_C = 135 deg, L-08).
-    Существование единственных острых пересечений w_A^arc = w_A^area (~34.36 deg) и w_B^arc = w_B^area (~55.64 deg)
-    следует по теореме о промежуточном значении (IVT) и подтверждено численным поиском корня (L-07).
+    Существование корней L-07 на (0, pi/2) следует по теореме о промежуточном значении (IVT), но сама по себе IVT
+    единственность не доказывает; строгая единственность всех 6 пересечений (и отсутствие корней в оставшихся 3 парах)
+    доказывается отдельно в docs/audit/EXPERIMENT_06_STRICT_ROOT_AUDIT.md (§6): для одноимённых пар f_{A,A} и f_{B,B} —
+    строгой монотонностью на всём (0, pi/2) (f'_{A,A} = -1/(2*pi) - (1+cos(alpha))/D^2 < 0 и f'_{B,B} > 0, откуда корни
+    при alpha_1 ~= 55.64 deg и alpha_2 ~= 34.36 deg в каноническом alpha = angle(A), что соответствует beta = 34.36/55.64 в Exp06);
+    для перекрёстных пар (B,C) и (A,C) — отсутствием корней на (0, pi/4] и строгой вогнутостью f''_{B,C} < 0 на [pi/4, pi/2];
+    для (C,B) и (C,A) — строгой монотонностью и точными рациональными корнями u = tan(alpha/2) in {1/2, 1/3}.
   domain_of_validity: "Евклидов прямоугольный треугольник: (a_c, b_c) in R_{>0}^2, alpha in (0, 90 deg)"
 
 C_connected_entities:
@@ -53,7 +58,7 @@ D_structural_coupling:
 E_parameter_space_behavior:
   shape_dependence_t: "w_C^arc = 1/4 и psi_C = 135 deg константны; все доли w_k и углы phi_A, phi_B зависят только от t"
   scale_dependence_lambda: "Доли w_k и углы phi_X, psi_X имеют степень однородности 0; длины дуг L_X — степень 1"
-  critical_points_and_limits: "В (3,4,5): w_C^arc = w_B^area = 0.25; при alpha ~= 34.36 deg и 55.64 deg совпадают острые доли дуг и площадей"
+  critical_points_and_limits: "В (3,4,5): w_C^arc = w_A^area = 0.25 (alpha = arctan(3/4)); в (4,3,5): w_C^arc = w_B^area = 0.25; одноимённые корни L-07 при alpha_1 ~= 55.64 deg и alpha_2 ~= 34.36 deg"
 
 F_verification_contract:
   source_implementations:
@@ -77,17 +82,22 @@ F_verification_contract:
     - "src/tests/frRelations.test.ts"
   numerical_stability_notes: >
     В src/math/experiments/arcSideAreaCorrespondence.ts:28–45 явно зафиксирован переход между legacy-обозначениями
-    Эксп. 01–05 и стандартной противоположно-сторонней нотацией. Все невязки < 1e-13.
+    Эксп. 01–05 и стандартной противоположно-сторонней нотацией (в Эксп. 06 параметр alphaDeg равен углу B = beta_canon).
+    Все невязки < 1e-13; интервальная IEEE-754 локализация корней #1–#4 имеет halfWidth <= 6.68e-13 deg.
 
 G_traceability:
   legacy_registry_aliases: ["F-007 (arc lengths)", "EXPERIMENT06_LAWS_CATALOG (L-01..L-08)"]
   epistemic_notes: >
     Опровергнутые гипотезы «предела ёмкости» L_max = pi*r/2 и тотальной эквивалентности w_k^arc = w_k^area
     фиксируются со статусом REFUTED и не входят в перечень истинных законов.
+    Для L-07 существование и единственность всех 6 пересечений доказаны аналитически через строгую монотонность и
+    строгую вогнутость (EXPERIMENT_06_STRICT_ROOT_AUDIT.md §6), тогда как числовые десятичные координаты трансцендентных
+    корней #1–#4 сохраняют статус NUMERICALLY_VERIFIED / NUMERICALLY_OBSERVED (IEEE-754 вилка без формальной CRlibm/MPFR сертификации).
 ```
 
 ## Дедуктивное обоснование и контрольные проверки
 
 $$w_C^{\text{arc}} = \frac{90^\circ}{360^\circ} = \frac{1}{4}, \qquad \left(\tan\frac{\varphi_A}{2}-1\right)\left(\tan\frac{\varphi_B}{2}-1\right) = 2, \qquad S_a^2 + S_b^2 = S_c^2, \qquad S_a + S_b - S_c = r^2.$$
 
+- Единственность острых корней `L-07` опирается не только на IVT, но и на строгую монотонность $f'_{A,A} < 0$, $f'_{B,B} > 0$, строгую вогнутость $f''_{B,C} < 0$ и алгебраическое решение для $(C,A)$, $(C,B)$ (подробно в [`EXPERIMENT_06_STRICT_ROOT_AUDIT.md`](../../../audit/EXPERIMENT_06_STRICT_ROOT_AUDIT.md), §6).
 - Проверено в `experiment01..06`, `experiment06.strictRootAudit.test.ts` и `frRelations.test.ts` (`absErr <= 1e-13`).
